@@ -116,9 +116,9 @@ Open **MOD MATRIX →** at the bottom right. Each of the eight rows connects a *
 
 In his letters to Richard Gagnon, Florian Schneider described a Kraftwerk studio experiment that fed another synthesizer into the vocal tract of a Votrax. A whole chord could pass through one mouth. That patch inspired the external input on Stimmverk. [Letters and diagrams](https://www.juliensauctions.com/en/articles/florian-schneider-new-documents-reveal-the-dna-of-robot-pop)
 
-1. On another track, hold a chord with a sawtooth sound. Send it to Stimmverk’s stereo sidechain. A saw has plenty of harmonics for the moving formants to pick out.
-2. Click **EXT INPUT** once for red. While the chord sounds, play the rhythm of the words on Stimmverk. The saw supplies the pitches. Stimmverk does the pronouncing.
-3. On the next pass, turn down the send halfway through a line. The pitched sound falls away, but you can still hear the hiss of the consonants. Bring the send back up and listen to the two parts become a voice again.
+**An Orchestron chord.** A sampler on a separate track holds a chord using an Orchestron **Choir** or **Strings** sample. An audio send from that track feeds Stimmverk’s stereo sidechain. One click on **EXT INPUT** selects the external source and lights the lamp red.
+
+While the chord rings, notes on the Stimmverk track set the rhythm of the syllables. The harmony stays with the sampler. With Choir, the held voices begin to form words. With Strings, the consonants take shape in the bowed sound. To my ear, that’s the sound of 1975.
 
 **To play chords under one line**, click again for blue **MIDI CH2**. Send the lyric triggers on channel 1 and hold the harmony on channel 2. Change that chord while the syllable sounds. In SPEAK the line keeps its timing when the channel 2 keys are released. The next click returns to the internal single-input setup.
 

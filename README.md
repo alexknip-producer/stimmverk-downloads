@@ -8,7 +8,9 @@ Stimmverk is a vocal synthesizer for Windows. The words come from a line of text
 
 ## From the workbench
 
-Florian Schneider’s studio experiments with Kraftwerk inspired me to build Stimmverk. In his letters to Votrax engineer Richard Gagnon, he described feeding another synthesizer into a speech synthesizer’s vocal tract. A keyboard chord could take on the articulation of a word. That idea found its way into Stimmverk’s external input. One instrument can supply the harmony and another can pronounce it. [Letters and diagrams from the Gagnon archive](https://www.juliensauctions.com/en/articles/florian-schneider-new-documents-reveal-the-dna-of-robot-pop)
+Florian Schneider’s studio experiments with Kraftwerk inspired me to build Stimmverk. In his letters to Votrax engineer Richard Gagnon, he described feeding another synthesizer into a speech synthesizer’s vocal tract. A keyboard chord could take on the articulation of a word. That idea found its way into Stimmverk’s external input. [Letters and diagrams from the Gagnon archive](https://www.juliensauctions.com/en/articles/florian-schneider-new-documents-reveal-the-dna-of-robot-pop)
+
+A chord played with an Orchestron **Choir** or **Strings** sample makes a good source for **EXT INPUT**. The chord can hang in the air while Stimmverk gives it words. To my ear, that’s the sound of 1975.
 
 SV01 is based on a dump of the Votrax SC-01 chip’s ROM. Its 512-byte phoneme table includes the timing of each sound.
 
