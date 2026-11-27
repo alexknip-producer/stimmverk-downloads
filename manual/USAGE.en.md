@@ -6,7 +6,7 @@ In syllable mode each keystroke takes the next syllable. In *silver sea*, the fi
 
 Names in **bold** appear on the panel. The screenshots show Windows x64 VST3 development build 0.12.19. The first public version will be 1.0.
 
-[First notes](#first-notes) · [Text and performance](#text-and-performance) · [Voice models](#voice-models) · [Sound controls](#sound-controls) · [Modulation](#modulation) · [External input](#external-input) · [Pronunciation](#pronunciation) · [Saving and troubleshooting](#saving-and-troubleshooting)
+[First notes](#first-notes) · [Text and performance](#text-and-performance) · [Voice models](#voice-models) · [Sound controls](#sound-controls) · [Modulation](#modulation) · [External input](#external-input) · [MIDI CH2](#midi-ch2) · [Pronunciation](#pronunciation) · [Saving and troubleshooting](#saving-and-troubleshooting)
 
 ## First notes
 
@@ -120,7 +120,22 @@ In his letters to Richard Gagnon, Florian Schneider described a Kraftwerk studio
 
 While the chord rings, notes on the Stimmverk track set the rhythm of the syllables. The harmony stays with the sampler. With Choir, the held voices begin to form words. With Strings, the consonants take shape in the bowed sound. To my ear, that’s the sound of 1975.
 
-**To play chords under one line**, click again for blue **MIDI CH2**. Send the lyric triggers on channel 1 and hold the harmony on channel 2. Change that chord while the syllable sounds. In SPEAK the line keeps its timing when the channel 2 keys are released. The next click returns to the internal single-input setup.
+## MIDI CH2
+
+In this mode one instance of Stimmverk plays two MIDI parts. The first controls articulation and the second supplies the harmony. One hand can tap out the words on a single key while the other holds a chord. A chord change can also fall in the middle of a sustained vowel.
+
+**Routing.** Both MIDI tracks in the DAW feed the same instance of Stimmverk. Set the first track to send on **channel 1** and the second on **channel 2**. A single track works too if its editor supports a separate channel for each note. Starting with **EXT INPUT** off, the first click selects the red audio input and the second selects blue **MIDI CH2**. The blue mode uses the internal carrier and needs no sidechain audio. One more click returns to ordinary keyboard playing.
+
+| Part | What the notes do |
+| --- | --- |
+| **Channel 1 · words** | In syllable mode each separate keystroke starts the next syllable. NEWSPEAK steps one phoneme at a time. In SPEAK Human and Robot, holding a key starts the line and releasing that trigger stops the phrase. |
+| **Channel 2 · pitch** | A single note supplies a melody, several notes supply a chord. Notes can join or leave during a vowel. The syllable stays in place and its opening consonant sounds only once. |
+
+**A two-bar part.** The first line reads *silver sea*, with EN selected and SPEAK off. Channel 2 holds a C major triad from the start of bar one. On channel 1 a single key in the middle register sounds three times for *sil-ver-sea*, with the last note tied into bar two. If channel 2 changes to an A minor triad on the second bar, the choir changes harmony on the held vowel of *sea*. The *s* sounds only on the original attack.
+
+**Which hand comes in first?** In the manual modes, a chord on channel 2 alone is silent. If the channel 1 note arrives first, articulation starts in silence and becomes audible when the harmony arrives, provided the trigger is still held. SPEAK handles an empty channel 2 differently. The line starts at the pitch of the channel 1 trigger, then follows the channel 2 notes as soon as they come in.
+
+**Resting the harmony.** Releasing the whole channel 2 chord with the pedal up lets the sound die away. In SPEAK the words keep their place in time as long as the channel 1 trigger is held. A new chord picks up the phrase wherever it has reached. Sustain on channel 2 holds the harmony across several channel 1 triggers. Line selection and manual next-phoneme keyswitches belong on channel 1. In unison, the **Count** layers are shared among the chord notes.
 
 ## Pronunciation
 
