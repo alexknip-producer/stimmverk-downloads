@@ -2,7 +2,7 @@
 
 [Руководство на русском](USAGE.ru.md)
 
-Sing the words *silver sea*. Two short syllables and a vowel you could hold for a whole bar. That last vowel is a good place to meet Stimmverk. Give it a line of text and it gives you a voice to play. You decide where the singer takes time and when the choir cuts off.
+In syllable mode each keystroke takes the next syllable. In *silver sea*, the first two syllables might take an eighth note each while the vowel in *sea* lasts a whole bar. In SPEAK mode the instrument handles the timing within the words.
 
 Names in **bold** appear on the panel. The screenshots show Windows x64 VST3 development build 0.12.19. The first public version will be 1.0.
 
@@ -12,8 +12,8 @@ Names in **bold** appear on the panel. The screenshots show Windows x64 VST3 dev
 
 1. With your DAW closed, extract the Windows ZIP. Copy both folders, `Stimmverk.vst3` and `dictionaries`, directly into `C:\Program Files\Common Files\VST3\`. Keep the VST3 bundle intact. The dictionaries sit beside it.
 2. Open your DAW, rescan VST3 instruments if needed, and load **Stimmverk** on an instrument track. Route a MIDI keyboard or a MIDI clip to that track. A new instance starts with **VOICE**, **DE** and the line `pulsare quasare die sonne der mond die sterne`.
-3. With **SPEAK** and **EXT INPUT** off, tap any key in the middle register a few times. Each attack brings the next syllable. Hold one key and listen for the vowel. **RESET** takes you back to the start of the line.
-4. Choose **EN** in **LANGUAGE** and type `silver sea` on the first line in **STRINGS**. Play C, E and G, two eighth notes and a long G. Press **RESET**, click **SPEAK** once and hold a single C. The singer now speaks the same words with its own inflection. Lift your finger to stop.
+3. With **SPEAK** and **EXT INPUT** off, any key in the middle register will do. Each keystroke brings the next syllable. A held key sustains the vowel. **RESET** takes the line back to the beginning.
+4. To use your own words, choose a language in **LANGUAGE** and enter a line in **STRINGS**. In **EN**, for example, *silver sea* takes three notes. In **SPEAK Human**, one held key is enough for the same words.
 
 ![Stimmverk voice page with the lyric editor above six groups of sound controls](images/voice.png)
 
@@ -21,7 +21,7 @@ Names in **bold** appear on the panel. The screenshots show Windows x64 VST3 dev
 
 **STRINGS** holds 12 lines of up to 512 characters of ordinary text each. Enter starts a new line. Click a line or its number to select it. **PREV** and **NEXT** change lines. **RESET** rewinds the selected line. The highlight follows the word sent to the synthesizer.
 
-**Bringing in a second voice.** Notes that begin at exactly the same instant share a syllable. To bring the voices in one by one, turn on **CHORDS**. Play C, hold it, then add E. With the red lamp, the second voice sings the syllable from the beginning. With the blue lamp, it slips straight into the vowel the first voice is holding. Lift both fingers before the next syllable.
+**Chord entrances.** Notes that start together share one syllable. **CHORDS** also lets the voices enter separately. If an E joins a sustained C, the red setting starts the syllable again on the E. With the blue setting, the second voice joins at the phoneme the first voice is holding. Once both keys are released, the next note starts a fresh syllable.
 
 Clicking a line is the simplest way to select it. To write line changes into a sequenced part, use the keys below. The numbers are for finding the switches in a piano roll, where octave labels vary from one host to another.
 
@@ -38,7 +38,7 @@ Click **SPEAK** to cycle through four ways of reading the selected line.
 | Off | Each note plays a syllable. Your playing sets its rhythm. |
 | Red · Human | Hold a key to hear the line with phrase intonation. |
 | Blue · Robot | Hold a key to hear the line spoken on the trigger pitch. |
-| White · NEWSPEAK | Each note plays one phoneme. Try four notes on `mama` to separate the two consonants and vowels. |
+| White · NEWSPEAK | Each note plays one phoneme. The word `mama` takes four notes, one for each consonant and vowel. |
 
 In Human and Robot, releasing the trigger stops the phrase. The next trigger starts at the beginning. When several notes arrive together, the lowest sets the speaking pitch. For a low speaking voice, try the A at 110 Hz, two octaves below concert A. Turn **Speech Rate** while a phrase plays to change its timing.
 
@@ -66,7 +66,7 @@ drei |200 vier =1
 
 ## Voice models
 
-Set the language to German, type `eins zwei drei` and record three repeated notes. Loop the bar and scroll over **MODEL**. Listen inside the word *zwei*. You’ll hear a short attack, a hiss, then the vowel opens. Even when the keys go down in exactly the same rhythm, the vowel can land differently in each voice. Right-click the menu to return to VOICE.
+A short German count, *eins zwei drei*, brings out differences in articulation between models. The word *zwei* opens with a short attack followed by a hiss. The vowel can land a little differently in each voice. Scrolling over **MODEL** switches voices while a phrase loops. A right click returns to VOICE.
 
 | Model | What to listen for |
 | --- | --- |
@@ -76,15 +76,15 @@ Set the language to German, type `eins zwei drei` and record three repeated note
 | **SV01** | A model of the Votrax SC-01. It can sing text, play named chip phonemes and read literal SC-01 port bytes. |
 | **SV02** | An SSI-263A model. Listen to the release of a plosive into the next vowel. Its phoneme editor also accepts timed chip commands. |
 
-### Inside the chip
+### How the models were developed
 
-The Votrax SC-01 holds its phoneme table in 512 bytes of ROM. Those bytes give the circuitry settings that shape a sound as it unfolds. When SV01 sings a sequence of chip commands in SPEAK, it takes their timing from that table. SV02 took us to a different memory dump, the 64 phoneme entries of the SSI-263A.
+**SV01 and the SC-01.** SV01 is based on a dump of the Votrax SC-01 chip’s ROM. Its 512-byte phoneme table encodes articulation and duration. When SPEAK plays a sequence of SC-01 commands, it uses that table to time the writes. For SV02 I used a different dump containing the SSI-263A’s 64 phoneme entries.
 
-For VT06 we also worked backwards from a recording. We listened to the turn from consonant to vowel in the German word *drei* and measured the rise of the first and third formants over just 10–20 milliseconds. Much of what makes the voice recognisable happens in that small fraction of a note.
+**VT06 and the VS-6.** The VS-6 was a large rack-mounted speech synthesizer with five stages of analogue resonators. There is no available dump for the VS-6. I reconstructed the signal path from Gagnon’s patent and used recordings of the instrument to tune the resonances, their movement and the consonants. In the German word *drei*, the second formant rises over just 10–20 milliseconds. I used measurements to locate that transition and made the final adjustment by ear.
 
 ## Sound controls
 
-Sing *ah* and move to *ee* without changing pitch. Your vocal folds keep the note going. Your tongue and lips change which harmonics ring in the space above them. Those bands of resonance are **formants**. Try two controls while playing a line. **Shift** moves the formants higher or lower. **Slew** gives you time to hear the mouth travelling between vowels.
+A singer can move from *ah* to *ee* without changing pitch. The shape of the mouth and throat changes, so different harmonics are reinforced. Those bands of resonance are **formants**. **Shift** moves them higher or lower. **Slew** sets the speed of the transition between articulations.
 
 | Section | Controls |
 | --- | --- |
@@ -97,7 +97,7 @@ Sing *ah* and move to *ee* without changing pitch. Your vocal folds keep the not
 
 Drag a knob vertically, scroll over it or use the arrow keys on a focused control. Double-click a knob to restore its default. **VELO** enables note velocity. **PITCH BEND** offers ±1 through ±12 semitones and ±24. **GLIDE DIRECTION** selects Both, Up or Down.
 
-**Rehearsing the machine choir.** Choose EN, switch SPEAK off and type `sea`. Turn **UNISON** red, set **Count** to 8 and play repeated notes. Give the voices a little space with **Image**, then raise **Choir**. The first *s* arrives on the beat. The other singers follow a little later. Listen for the moment their breath resolves into a single vowel. Add a little **Detune** to hear the held vowel beat gently against itself.
+**The machine choir.** A word like *sea* brings out the difference between **Choir** and **Detune**. With **UNISON** red and **Count** at 8, eight voices share a note. **Choir** spreads their consonants in time, so several voices can be heard coming in on the *s*. A little **Detune** produces slow beating on the sustained vowel. **Image** places the voices across the stereo field.
 
 Click **UNISON** again for blue. The voices now divide between the notes of a chord. The next click brings up the white mode, which gives the released voices room to ring on. One more click switches unison off. **SUB** puts layers an octave down. **MONO** keeps one current note. **LEGATO** lets a joined pitch change continue the articulation in syllable mode.
 
