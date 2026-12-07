@@ -1,34 +1,97 @@
-# Stimmverk
+# STIMMVERK
 
-Stimmverk is a vocal synthesizer for Windows. The words come from a line of text, the melody and rhythm from a keyboard. Each note can carry a syllable, or a single held key can set a whole line in motion in SPEAK mode.
+**Virtual analog vocal synthesizer**
 
-[Русская страница](README.ru.md) · [Player’s manual](manual/USAGE.en.md) · [Руководство музыканта](manual/USAGE.ru.md)
+*Speech synthesis reimagined for music.*
 
-![Stimmverk’s voice panel, with the German opening phrase in the lyric editor](manual/images/voice.png)
+[![Donate — Support Volgastimme](https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-E87524?style=for-the-badge)](https://web.tribute.tg/e/20G)
 
-## From the workbench
+Free to use. Independent development. [Support with a donation](https://web.tribute.tg/e/20G).
 
-Florian Schneider’s studio experiments with Kraftwerk inspired me to build Stimmverk. In his letters to Votrax engineer Richard Gagnon, he described feeding another synthesizer into a speech synthesizer’s vocal tract. A keyboard chord could take on the articulation of a word. That idea found its way into Stimmverk’s external input. [Letters and diagrams from the Gagnon archive](https://www.juliensauctions.com/en/articles/florian-schneider-new-documents-reveal-the-dna-of-robot-pop)
+STIMMVERK turns written text into something you can play. Type a line, give it a melody or a rhythm with MIDI, and shape the voice like any other synthesizer.
 
-A chord played with an Orchestron **Choir** or **Strings** sample makes a good source for **EXT INPUT**. The chord can hang in the air while Stimmverk gives it words. To my ear, that’s the sound of 1975.
+Inspired by 20th-century speech technology, Florian Schneider's Robovox and the instruments of Votrax, STIMMVERK explores the musical character of electronic speech. The voice can be a melodic lead, a rhythmic sequence, a synthetic choir or a sound in its own right. The machine is not trying to disappear.
 
-SV01 is based on a dump of the Votrax SC-01 chip’s ROM. Its 512-byte phoneme table includes the timing of each sound.
+[Downloads](#downloads) · [Player's manual](manual/USAGE.en.md) · [Русская версия](README.ru.md) · [Donate](https://web.tribute.tg/e/20G)
 
-VT06 grew out of a different process. The original Votrax VS-6 was a large rack-mounted speech synthesizer with an analogue vocal tract. There is no available dump for it. I used Gagnon’s patent to reconstruct the signal path and tuned the model by ear against recordings. A recording of a German count was particularly useful. A slightly longer hiss in *zwei* was enough to change where the vowel fell against the beat.
+![STIMMVERK voice panel and text editor](manual/images/voice.png)
 
-## The machine choir
+## Words are playable
 
-Stimmverk has five voice models. VOICE is a singing formant synthesizer. VT06 and VT06HF are based on the VS-6 vocal tract, while SV01 and SV02 model the SC-01 and SSI-263A speech chips. Some of their differences are easiest to hear in the first instant of a word, as a consonant gives way to a vowel.
+Enter your own text and decide how it moves through the music.
 
-Several singers can hold the same pitch and still come in a little apart. The **Choir** control sets how far their entrances can spread in time. On a word like *sea*, the individual *s* sounds can be heard across the stereo field when **Image** spreads the voices. They settle into one long vowel.
+- **Syllable mode** — play one syllable per note and sustain its vowel.
+- **NEWSPEAK** — step through the individual phonemes with MIDI notes.
+- **SPEAK Human / Robot** — trigger an entire phrase with a single held key, with phrase intonation or a fixed pitch.
+- **MIDI CH2** — play the words and their harmony independently. Change a chord in the middle of a vowel without restarting its consonant.
 
-## Download
+Write in English, German, Russian or French. Edit pronunciation at the phoneme level, switch voices or languages within a line, and build phrases with pauses, timing changes and loops.
 
-**Version 1.0 for Windows x64 (VST3) is in development.** The public build will appear here. The manuals describe the current instrument.
+## Voices and machines
 
-| Read on GitHub | Download the manual |
+Five voice models explore different approaches to electronic articulation.
+
+| Model | Character |
 | --- | --- |
-| [English manual](manual/USAGE.en.md) | [English PDF](https://github.com/alexknip-producer/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-EN.pdf) |
-| [Руководство на русском](manual/USAGE.ru.md) | [PDF на русском](https://github.com/alexknip-producer/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-RU.pdf) |
+| **VT06** | A reconstruction of the five-stage vocal tract of the Votrax VS-6. |
+| **VT06HF** | A wideband variation of VT06. |
+| **VOICE** | A singing formant synthesizer, with roots in JIANT / Felucca / FM-1. |
+| **SV01** | A model of the Votrax SC-01 speech chip. |
+| **SV02** | A model of the SSI-263A (SC-02 family). |
 
-Volgastimme / Alex Knip · Saratov
+The models share a musical interface but retain their own articulation and sonic character. SV01 and SV02 support original compatible ROM data; availability of these models depends on the corresponding external ROM files. Details will accompany the release.
+
+## Shape the voice
+
+STIMMVERK gives you control over the sound of the speech itself: formant shift, resonance, transitions, breath, consonant noise, carrier waveform and more.
+
+**Machine Ensemble** takes a single electronic voice into polyphony and unison, with up to 64 voice layers. Detune the pitches, spread the voices across the stereo field or stagger the consonants with **Choir**. Different voices can enter separately and come together on the same vowel.
+
+An eight-slot modulation matrix, three LFOs, two envelopes and MIDI control make the instrument playable beyond its text editor.
+
+![STIMMVERK modulation matrix, LFOs and envelopes](manual/images/mod-matrix.png)
+
+## EXT INPUT — a different kind of voice
+
+Instead of the internal carrier, feed another instrument into STIMMVERK's audio sidechain. The external sound supplies the tone and harmony; STIMMVERK supplies the articulation.
+
+Try a sustained string-machine or choir chord, a sawtooth synth, or a more abstract sound. Play the words with MIDI while the other instrument supplies the notes.
+
+This part of STIMMVERK is a tribute to Florian Schneider's experiments with Votrax. His correspondence with engineer Richard Gagnon describes the idea of feeding a musical source through a speech synthesizer's vocal tract. [Letters and diagrams from the Gagnon archive](https://www.juliensauctions.com/en/articles/florian-schneider-new-documents-reveal-the-dna-of-robot-pop).
+
+## Downloads
+
+**STIMMVERK 1.0 — first public release in preparation.**
+
+The planned first release is a **Windows x64 VST3 instrument** for compatible DAWs. The download and corresponding source archive will be available on the [Releases page](https://github.com/alexknip-producer/stimmverk-downloads/releases) once published.
+
+| Player's manual | PDF |
+| --- | --- |
+| [English](manual/USAGE.en.md) | [Download English PDF](manual/Stimmverk-EN.pdf) |
+| [Русский](manual/USAGE.ru.md) | [Скачать PDF на русском](manual/Stimmverk-RU.pdf) |
+
+The screenshots and manuals currently document development builds; the first release may differ in details.
+
+Enjoy the instrument? **[Support Volgastimme with a donation](https://web.tribute.tg/e/20G)**.
+
+## Origins & credits
+
+STIMMVERK is an independent musical instrument by Volgastimme / Alex Knip. It brings historical speech-synthesis ideas into a contemporary performance and sound-design environment rather than attempting to reproduce one particular machine in its entirety.
+
+The VT06 vocal tract was developed from Richard Gagnon's patent and refined against recordings and listening tests. The VOICE model and parts of its articulation and language system build on [JIANT](https://github.com/juanjiant-bit/JIANT) by Leo Kuroshita / Hügelton Instruments. The chip models draw on speech-synthesis research and the work of the emulation community. Full technical credits and third-party notices will accompany the source and binary packages.
+
+STIMMVERK is an independent project, not affiliated with Kraftwerk or Votrax.
+
+## Support
+
+STIMMVERK is intended to be free to use, with no paid feature tiers. The program is licensed under GNU GPL v3 only (GPL-3.0-only); each public binary release will be accompanied by its corresponding source and license notices.
+
+If you enjoy the instrument and would like to support further experiments:
+
+**[Support Volgastimme](https://web.tribute.tg/e/20G)**
+
+Support is entirely voluntary.
+
+---
+
+**VOLGASTIMME** · Alex Knip · Saratov
