@@ -29,9 +29,9 @@ Five voice models explore different approaches to electronic articulation.
 
 | Model | Character |
 | --- | --- |
-| **VOICE** | A singing formant synthesizer, with roots in JIANT. |
 | **VT06** | A reconstruction of the five-stage vocal tract of the Votrax VS-6. |
 | **VT06HF** | A wideband variation of VT06. |
+| **VOICE** | A singing formant synthesizer, with roots in JIANT FM / Felucca. |
 | **SV01** | A model of the Votrax SC-01 speech chip. |
 | **SV02** | A model of the SSI-263A (SC-02 family). |
 
