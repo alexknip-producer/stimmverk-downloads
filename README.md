@@ -61,11 +61,9 @@ This part of STIMMVERK is a tribute to Florian Schneider's experiments with Votr
 
 ## Downloads
 
-**[Download STIMMVERK 1.0 for Windows x64 (VST3)](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-1.0-f2470f4-Windows-x64-Setup.exe)**
+Windows VST3 downloads are temporarily paused. Check back here for the installer and portable ZIP.
 
-Run the installer to install the plug-in, dictionaries and ten factory presets. A Windows x64 DAW with VST3 instrument support is required.
-
-[Portable ZIP](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-1.0-f2470f4-Windows-x64.zip) · [Source code](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-v1.0-Source.zip) · [Checksums](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/SHA256SUMS.txt)
+[Source code](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-v1.0-Source.zip) · [Checksums](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/SHA256SUMS.txt)
 
 ### ROM data
 
