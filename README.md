@@ -39,7 +39,7 @@ Run the installer to install the plug-in, dictionaries and ten factory presets. 
 
 ## License and support
 
-All voices and controls are free. If you would like to support development, donations are welcome and entirely voluntary. Stimmverk is licensed under **GPL-3.0-only**. Each public release will include a **Stimmverk-v…-Source.zip** beside the Windows download, with the editable sources for that version, build instructions and third-party notices. Choose that attachment when downloading the source. GitHub’s automatic source links contain this presentation page and its manuals.
+All voices and controls are free. If you would like to support development, donations are welcome and entirely voluntary. Stimmverk is licensed under **GPL-3.0-only**. Download **Stimmverk-v1.0-Source.zip** for the editable sources, build instructions and third-party notices for this version. GitHub’s automatic source links contain this presentation page and its manuals.
 
 [Font notices for the PDF manuals](manual/FONT-NOTICES.txt)
 
