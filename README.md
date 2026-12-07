@@ -4,11 +4,15 @@
 
 *Speech synthesis reimagined for music.*
 
+[![Donate — Support Volgastimme](https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-E87524?style=for-the-badge)](https://web.tribute.tg/e/20G)
+
+Free to use. Independent development. [Support with a donation](https://web.tribute.tg/e/20G).
+
 STIMMVERK turns written text into something you can play. Type a line, give it a melody or a rhythm with MIDI, and shape the voice like any other synthesizer.
 
 Inspired by 20th-century speech technology, Florian Schneider's Robovox and the instruments of Votrax, STIMMVERK explores the musical character of electronic speech. The voice can be a melodic lead, a rhythmic sequence, a synthetic choir or a sound in its own right. The machine is not trying to disappear.
 
-[Downloads](#downloads) · [Player's manual](manual/USAGE.en.md) · [Русская версия](README.ru.md) · [Support Volgastimme](#support)
+[Downloads](#downloads) · [Player's manual](manual/USAGE.en.md) · [Русская версия](README.ru.md) · [Donate](https://web.tribute.tg/e/20G)
 
 ![STIMMVERK voice panel and text editor](manual/images/voice.png)
 
@@ -67,6 +71,8 @@ The planned first release is a **Windows x64 VST3 instrument** for compatible DA
 | [Русский](manual/USAGE.ru.md) | [Скачать PDF на русском](manual/Stimmverk-RU.pdf) |
 
 The screenshots and manuals currently document development builds; the first release may differ in details.
+
+Enjoy the instrument? **[Support Volgastimme with a donation](https://web.tribute.tg/e/20G)**.
 
 ## Origins & credits
 
