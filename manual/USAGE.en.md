@@ -1,7 +1,5 @@
 # Stimmverk · Player’s manual
 
-[Руководство на русском](USAGE.ru.md)
-
 In syllable mode each keystroke takes the next syllable. In *silver sea*, the first two syllables might take an eighth note each while the vowel in *sea* lasts a whole bar. In SPEAK mode the instrument handles the timing within the words.
 
 Names in **bold** appear on the panel. The screenshots show Windows x64 VST3 development build 0.12.19. The first public version will be 1.0.
@@ -9,6 +7,8 @@ Names in **bold** appear on the panel. The screenshots show Windows x64 VST3 dev
 [First notes](#first-notes) · [Text and performance](#text-and-performance) · [Voice models](#voice-models) · [Sound controls](#sound-controls) · [Modulation](#modulation) · [External input](#external-input) · [MIDI CH2](#midi-ch2) · [Pronunciation](#pronunciation) · [Saving and troubleshooting](#saving-and-troubleshooting)
 
 ## First notes
+
+The Windows installer offers optional downloads of SC-01 and SSI-263A ROM data from third-party sources. The ROMs are not bundled. Both downloads can be skipped, and the installer can be run again later to add them. For a manual installation, place `sc01.bin` and/or `ssi263a.bin` in a `roms` folder beside `Stimmverk.vst3`. A new instance detects them automatically. If an open instance reports **ROM missing**, use **Locate ROM folder** or **Load ROM**. VOICE, VT06 and VT06HF do not require these ROMs.
 
 1. With your DAW closed, extract the Windows ZIP. Copy both folders, `Stimmverk.vst3` and `dictionaries`, directly into `C:\Program Files\Common Files\VST3\`. Keep the VST3 bundle intact. The dictionaries sit beside it.
 2. Open your DAW, rescan VST3 instruments if needed, and load **Stimmverk** on an instrument track. Route a MIDI keyboard or a MIDI clip to that track. A new instance starts with **VOICE**, **DE** and the line `pulsare quasare die sonne der mond die sterne`.
