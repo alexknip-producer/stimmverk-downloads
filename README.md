@@ -20,15 +20,27 @@ VT06 grew out of a different process. The original Votrax VS-6 was a large rack-
 
 Stimmverk has five voice models. VOICE is a singing formant synthesizer. VT06 and VT06HF are based on the VS-6 vocal tract, while SV01 and SV02 model the SC-01 and SSI-263A speech chips. Some of their differences are easiest to hear in the first instant of a word, as a consonant gives way to a vowel.
 
+STIMMOTOR gives these voices their articulation. Its design grew out of work on speech chips, analogue vocal tracts and the way a singer moves between notes. The VOICE model carries forward formant tuning, articulation rules and word banks from JIANT, with roots in Felucca by Leo Kuroshita and Hügelton Instruments.
+
 Several singers can hold the same pitch and still come in a little apart. The **Choir** control sets how far their entrances can spread in time. On a word like *sea*, the individual *s* sounds can be heard across the stereo field when **Image** spreads the voices. They settle into one long vowel.
 
 ## Download
 
-**Version 1.0 for Windows x64 (VST3) is in development.** The public build will appear here. The manuals describe the current instrument.
+**[Download STIMMVERK 1.0 for Windows x64 (VST3)](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-1.0-f2470f4-Windows-x64-Setup.exe)**
+
+Run the installer to install the plug-in, dictionaries and ten factory presets. SC-01 and SSI-263A voice data are downloaded separately during installation. Both options are selected by default.
+
+[Portable ZIP](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-1.0-f2470f4-Windows-x64.zip) · [Source code](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-v1.0-Source.zip) · [Checksums](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/SHA256SUMS.txt)
 
 | Read on GitHub | Download the manual |
 | --- | --- |
-| [English manual](manual/USAGE.en.md) | [English PDF](https://github.com/alexknip-producer/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-EN.pdf) |
-| [Руководство на русском](manual/USAGE.ru.md) | [PDF на русском](https://github.com/alexknip-producer/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-RU.pdf) |
+| [English manual](manual/USAGE.en.md) | [English PDF](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-EN.pdf) |
+| [Руководство на русском](manual/USAGE.ru.md) | [PDF на русском](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-RU.pdf) |
+
+## License and support
+
+All voices and controls are free. If you would like to support development, donations are welcome and entirely voluntary. Stimmverk is licensed under **GPL-3.0-only**. Each public release will include a **Stimmverk-v…-Source.zip** beside the Windows download, with the editable sources for that version, build instructions and third-party notices. Choose that attachment when downloading the source. GitHub’s automatic source links contain this presentation page and its manuals.
+
+[Font notices for the PDF manuals](manual/FONT-NOTICES.txt)
 
 Volgastimme / Alex Knip · Saratov

@@ -1,0 +1,3 @@
+ed17ecc23f15b786f53b15bfbe6112a2aa5e45d5b9e4efcdf646196c3368c5dc  Stimmverk-1.0-f2470f4-Windows-x64-Setup.exe
+fc3613bb1d4adf19192ffddbb0999348db7a6712a0f6454526c3838241e8d550  Stimmverk-1.0-f2470f4-Windows-x64.zip
+3edd4a86453e5df1adbfae10fa097571552b637284df6442cd437bba46142026  Stimmverk-v1.0-Source.zip

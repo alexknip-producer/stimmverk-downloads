@@ -20,15 +20,27 @@ Stimmverk — вокальный синтезатор для Windows. Текст
 
 В Stimmverk пять моделей голоса. VOICE — поющий формантный синтезатор. VT06 и VT06HF основаны на речевом тракте VS-6, а в основе SV01 и SV02 лежат чипы SC-01 и SSI-263A. Разницу между ними хорошо слышно в начале слова, пока согласная переходит в гласную.
 
+За артикуляцию этих голосов отвечает собственный движок STIMMOTOR. Его устройство складывалось из исследований речевых чипов, аналоговых голосовых трактов и того, как певец переходит с ноты на ноту. В VOICE сохранились настройки формант, правила артикуляции и банки слов из JIANT, восходящего к Felucca Лео Куроситы и Hügelton Instruments.
+
 В хоре голоса могут петь одну ноту и всё же вступать чуть вразнобой. Именно за эту разницу во времени отвечает ручка **Choir**. В слоге «ша» несколько коротких «ш» расходятся по стерео, если развести голоса ручкой **Image**. Затем остаётся общее, долгое «а».
 
 ## Скачать
 
-**Версия 1.0 для Windows x64 (VST3) в разработке.** Здесь появится публичная сборка. Пока доступны руководства по текущей версии инструмента.
+**[Скачать STIMMVERK 1.0 для Windows x64 (VST3)](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-1.0-f2470f4-Windows-x64-Setup.exe)**
+
+Установщик добавит плагин, словари и десять заводских пресетов. Образы SC-01 и SSI-263A загружаются отдельно во время установки. Обе загрузки включены по умолчанию.
+
+[Переносимый ZIP](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-1.0-f2470f4-Windows-x64.zip) · [Исходники](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-v1.0-Source.zip) · [Контрольные суммы](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/SHA256SUMS.txt)
 
 | Читать на GitHub | Скачать руководство |
 | --- | --- |
-| [Руководство на русском](manual/USAGE.ru.md) | [PDF на русском](https://github.com/alexknip-producer/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-RU.pdf) |
-| [English manual](manual/USAGE.en.md) | [English PDF](https://github.com/alexknip-producer/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-EN.pdf) |
+| [Руководство на русском](manual/USAGE.ru.md) | [PDF на русском](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-RU.pdf) |
+| [English manual](manual/USAGE.en.md) | [English PDF](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/manual/Stimmverk-EN.pdf) |
+
+## Лицензия и поддержка
+
+Все голоса и функции доступны бесплатно. Если хочется поддержать работу над инструментом, это можно сделать добровольным пожертвованием. STIMMVERK распространяется по **GPL-3.0-only**. В каждом публичном выпуске рядом со сборкой для Windows появится **Stimmverk-v…-Source.zip** с редактируемыми исходниками этой версии, инструкцией по сборке и лицензиями компонентов. Для получения исходников скачайте именно это вложение. Автоматические архивы GitHub содержат страницу инструмента и руководства.
+
+[Лицензии шрифтов в PDF-руководствах](manual/FONT-NOTICES.txt)
 
 Volgastimme / Alex Knip · Саратов
