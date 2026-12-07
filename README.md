@@ -4,7 +4,7 @@
 
 *Speech synthesis reimagined for music.*
 
-[![Donate — Support Volgastimme](https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-E87524?style=for-the-badge)](https://web.tribute.tg/e/20G)
+[![Donate — Support Volgastimme](https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-526A80?style=for-the-badge&labelColor=263746)](https://web.tribute.tg/e/20G)
 
 STIMMVERK is an independent, free-to-use musical instrument inspired by 20th-century speech technology, Florian Schneider's Robovox and the instruments of Votrax.
 
@@ -104,7 +104,7 @@ STIMMVERK is licensed under GNU GPL v3 only (GPL-3.0-only). All features are fre
 
 STIMMVERK is developed independently under Volgastimme. If you enjoy the instrument, your support helps further development and new musical experiments.
 
-[![Donate — Support Volgastimme](https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-E87524?style=for-the-badge)](https://web.tribute.tg/e/20G)
+[![Donate — Support Volgastimme](https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-526A80?style=for-the-badge&labelColor=263746)](https://web.tribute.tg/e/20G)
 
 All donations are voluntary.
 
