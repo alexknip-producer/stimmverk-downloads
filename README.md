@@ -7,7 +7,7 @@
 <details>
 <summary><img alt="Donate / Support VOLGASTIMME" src="https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-506477?style=for-the-badge&amp;labelColor=293B4D"></summary>
 
-- <a href="https://web.tribute.tg/e/20G">Tribute <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/telegram.svg" width="16" height="16" alt="Telegram"></a>
+- <a href="https://t.me/tribute/app?startapp=dVJH">Tribute <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/telegram.svg" width="16" height="16" alt="Telegram"></a>
 - <a href="https://boosty.to/volgastimme/donate">Boosty <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/web.svg" width="16" height="16" alt=""></a>
 
 </details>
@@ -18,7 +18,7 @@ Write the words. Play the melody. Shape the voice.
 
 From rhythmic electronic speech to melodic voices and machine choirs, STIMMVERK brings speech synthesis into the world of musical performance and sound design. The machine is not trying to sound human.
 
-[Downloads](#downloads) · [Player's manual](manual/USAGE.en.md) · [Tribute](https://web.tribute.tg/e/20G) · [Boosty](https://boosty.to/volgastimme/donate)
+[Downloads](#downloads) · [Player's manual](manual/USAGE.en.md) · [Tribute](https://t.me/tribute/app?startapp=dVJH) · [Boosty](https://boosty.to/volgastimme/donate)
 
 ![STIMMVERK voice panel and text editor](manual/images/voice.png)
 
@@ -115,7 +115,7 @@ STIMMVERK is developed independently under Volgastimme. If you enjoy the instrum
 <details>
 <summary><img alt="Donate / Support VOLGASTIMME" src="https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-506477?style=for-the-badge&amp;labelColor=293B4D"></summary>
 
-- <a href="https://web.tribute.tg/e/20G">Tribute <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/telegram.svg" width="16" height="16" alt="Telegram"></a>
+- <a href="https://t.me/tribute/app?startapp=dVJH">Tribute <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/telegram.svg" width="16" height="16" alt="Telegram"></a>
 - <a href="https://boosty.to/volgastimme/donate">Boosty <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/web.svg" width="16" height="16" alt=""></a>
 
 </details>
