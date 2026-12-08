@@ -73,7 +73,6 @@ EXT INPUT pays tribute to Florian Schneider's experiments with Votrax. His corre
 
 The installer includes the plug-in, dictionaries and ten factory presets.
 
-- [Source code — STIMMVERK 1.0](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-v1.0-Source.zip)
 - [SHA-256 checksums](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/SHA256SUMS.txt)
 
 ### ROM data
@@ -102,7 +101,7 @@ STIMMVERK is an independent project and is not affiliated with Kraftwerk or Votr
 
 ## License & support
 
-STIMMVERK is licensed under GNU GPL v3 only (GPL-3.0-only). All features are free. The source archive linked above contains the editable sources, build instructions and third-party notices. GitHub's automatic source archives contain the presentation repository, not the plug-in source code.
+STIMMVERK is licensed under GNU GPL v3 only (GPL-3.0-only). All features are free. The source archive for this release contains the editable sources, build instructions and third-party notices. GitHub's automatic source archives contain the presentation repository, not the plug-in source code.
 
 STIMMVERK is developed independently under Volgastimme. If you enjoy the instrument, your support helps further development and new musical experiments.
 
