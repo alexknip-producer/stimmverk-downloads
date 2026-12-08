@@ -69,7 +69,9 @@ EXT INPUT pays tribute to Florian Schneider's experiments with Votrax. His corre
 
 **STIMMVERK 1.0 — Windows x64 / VST3**
 
-Binary downloads are temporarily unavailable. The corresponding source code and documentation remain available.
+**[Download STIMMVERK 1.0 installer for Windows x64 (VST3)](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-1.0-f2470f4-Windows-x64-Setup.exe)**
+
+The installer includes the plug-in, dictionaries and ten factory presets.
 
 - [Source code — STIMMVERK 1.0](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/Stimmverk-v1.0-Source.zip)
 - [SHA-256 checksums](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/SHA256SUMS.txt)
