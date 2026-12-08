@@ -4,7 +4,13 @@
 
 *Speech synthesis reimagined for music.*
 
-[![Tribute](https://img.shields.io/badge/Tribute-506477?style=for-the-badge)](https://web.tribute.tg/e/20G) [![Boosty](https://img.shields.io/badge/Boosty-394959?style=for-the-badge)](https://boosty.to/volgastimme/donate)
+<details>
+<summary><img alt="Donate / Support VOLGASTIMME" src="https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-506477?style=for-the-badge&amp;labelColor=293B4D"></summary>
+
+- [Tribute (TG)](https://web.tribute.tg/e/20G)
+- [Boosty](https://boosty.to/volgastimme/donate)
+
+</details>
 
 STIMMVERK is an independent, free-to-use musical instrument inspired by 20th-century speech technology, Florian Schneider's Robovox and the instruments of Votrax.
 
@@ -106,7 +112,13 @@ STIMMVERK is licensed under GNU GPL v3 only (GPL-3.0-only). All features are fre
 
 STIMMVERK is developed independently under Volgastimme. If you enjoy the instrument, your support helps further development and new musical experiments.
 
-[![Tribute](https://img.shields.io/badge/Tribute-506477?style=for-the-badge)](https://web.tribute.tg/e/20G) [![Boosty](https://img.shields.io/badge/Boosty-394959?style=for-the-badge)](https://boosty.to/volgastimme/donate)
+<details>
+<summary><img alt="Donate / Support VOLGASTIMME" src="https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-506477?style=for-the-badge&amp;labelColor=293B4D"></summary>
+
+- [Tribute (TG)](https://web.tribute.tg/e/20G)
+- [Boosty](https://boosty.to/volgastimme/donate)
+
+</details>
 
 All donations are voluntary.
 
