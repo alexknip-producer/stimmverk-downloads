@@ -4,13 +4,7 @@
 
 *Speech synthesis reimagined for music.*
 
-<details>
-<summary><img alt="Donate / Support VOLGASTIMME" src="https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-506477?style=for-the-badge&amp;labelColor=293B4D"></summary>
-
-- <a href="https://t.me/tribute/app?startapp=dVJH">Tribute <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/telegram.svg" width="16" height="16" alt="Telegram"></a>
-- <a href="https://boosty.to/volgastimme/donate">Boosty <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/web.svg" width="16" height="16" alt=""></a>
-
-</details>
+**Support VOLGASTIMME** · [Tribute](https://t.me/tribute/app?startapp=dVJH) · [Boosty](https://boosty.to/volgastimme/donate)
 
 STIMMVERK is an independent, free-to-use musical instrument inspired by 20th-century speech technology, Florian Schneider's Robovox and the instruments of Votrax.
 
@@ -112,13 +106,7 @@ STIMMVERK is licensed under GNU GPL v3 only (GPL-3.0-only). All features are fre
 
 STIMMVERK is developed independently under Volgastimme. If you enjoy the instrument, your support helps further development and new musical experiments.
 
-<details>
-<summary><img alt="Donate / Support VOLGASTIMME" src="https://img.shields.io/badge/DONATE-SUPPORT%20VOLGASTIMME-506477?style=for-the-badge&amp;labelColor=293B4D"></summary>
-
-- <a href="https://t.me/tribute/app?startapp=dVJH">Tribute <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/telegram.svg" width="16" height="16" alt="Telegram"></a>
-- <a href="https://boosty.to/volgastimme/donate">Boosty <img src="https://raw.githubusercontent.com/alexknip-volgastimme/alexknip-volgastimme.github.io/main/assets/web.svg" width="16" height="16" alt=""></a>
-
-</details>
+**Support VOLGASTIMME** · [Tribute](https://t.me/tribute/app?startapp=dVJH) · [Boosty](https://boosty.to/volgastimme/donate)
 
 All donations are voluntary.
 
