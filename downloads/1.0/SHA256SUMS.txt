@@ -1,2 +1,2 @@
-e57e66135ec808d344dd0cd3c687ea6ce21c2c54452ce6a93a86377a1eff8160  Stimmverk-1.0-039386f-Windows-x64-Setup.exe
-31e34c5bf8566f7368e131ec8cd3a2f2195743bcef4ae47d70cd8ad8ce50be94  Stimmverk-v1.0-Source.zip
+baa3913c3e706eb2f93da4fde6127400a1b6c9a91d3cecd93c5f522452834b9b  Stimmverk-1.0-039386f-Windows-x64-Setup.exe
+2aa6b1c0636583fd168d873945269084c04d9252c2b70fc3239048882274cd9f  Stimmverk-v1.0-Source.zip
