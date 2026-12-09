@@ -69,6 +69,11 @@ jobs:
           rm -rf "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
           ditto build/VST3/Release/Stimmverk.component "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
           codesign --force --deep --sign - "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
+          killall -9 AudioComponentRegistrar 2>/dev/null || true
+          for attempt in {1..15}; do
+            if auval -a | grep -q 'aumu Stvk Vlgs'; then break; fi
+            sleep 2
+          done
           auval -v aumu Stvk Vlgs
       - name: Configure optional Developer ID signing
         env:
