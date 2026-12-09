@@ -36,6 +36,7 @@ jobs:
           -DVST3_SDK_ROOT="$HOME/stimm-ci-sdk/vst3sdk"
           -DSMTG_AUDIOUNIT_SDK_PATH="$HOME/stimm-ci-sdk/AudioUnitSDK"
           -DSTIMMVERK_BUILD_AU=ON
+          -DSMTG_CODE_SIGN_IDENTITY_MAC=-
           -DCMAKE_OSX_ARCHITECTURES='arm64;x86_64'
           -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
           -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_ALLOWED=NO
