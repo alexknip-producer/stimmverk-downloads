@@ -66,6 +66,7 @@ jobs:
       - name: AU validation
         run: |
           mkdir -p "$HOME/Library/Audio/Plug-Ins/Components"
+          rm -rf "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
           ditto build/VST3/Release/Stimmverk.component "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
           codesign --force --deep --sign - "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
           auval -v aumu Stvk Vlgs
