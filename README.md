@@ -73,6 +73,8 @@ EXT INPUT pays tribute to Florian Schneider's experiments with Votrax. His corre
 
 The installer includes the plug-in, dictionaries and ten factory presets.
 
+- [SHA-256 checksums](https://github.com/alexknip-volgastimme/stimmverk-downloads/raw/refs/heads/main/downloads/1.0/SHA256SUMS.txt)
+
 ### ROM data
 
 **The original SC-01 and SSI-263A ROM data are not included in the STIMMVERK distribution.**
