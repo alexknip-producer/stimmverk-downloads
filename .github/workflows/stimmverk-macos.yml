@@ -2,6 +2,8 @@ name: STIMMVERK macOS
 on:
   push:
     branches: [build-source]
+    paths-ignore:
+      - '.github/workflows/stimmverk-windows.yml'
   workflow_dispatch:
 concurrency:
   group: macos-build-source

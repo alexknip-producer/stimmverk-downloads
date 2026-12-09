@@ -1,5 +1,5 @@
 #!/bin/bash
-set -euo pipefail
+set -euxo pipefail
 if [[ ${CI:-} != true || ${RUNNER_OS:-} != macOS ]]; then
   echo 'Run this destructive installation test only on a disposable GitHub macOS runner.' >&2
   exit 1
