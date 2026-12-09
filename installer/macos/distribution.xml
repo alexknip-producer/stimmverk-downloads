@@ -7,10 +7,10 @@
   <choices-outline>
     <line choice="shared"/><line choice="vst"/><line choice="au"/><line choice="sc01"/><line choice="ssi263a"/>
   </choices-outline>
-  <choice id="vst" title="STIMMVERK VST3" selected="true"><pkg-ref id="org.volgastimme.stimmverk.vst"/></choice>
-  <choice id="au" title="STIMMVERK AU" selected="true"><pkg-ref id="org.volgastimme.stimmverk.au"/></choice>
-  <choice id="sc01" title="SC-01 ROM (Download)" selected="true"><pkg-ref id="org.volgastimme.stimmverk.sc01"/></choice>
-  <choice id="ssi263a" title="SSI-263A ROM (Download)" selected="true"><pkg-ref id="org.volgastimme.stimmverk.ssi263a"/></choice>
+  <choice id="vst" title="STIMMVERK VST3" start_selected="true"><pkg-ref id="org.volgastimme.stimmverk.vst"/></choice>
+  <choice id="au" title="STIMMVERK AU" start_selected="true"><pkg-ref id="org.volgastimme.stimmverk.au"/></choice>
+  <choice id="sc01" title="SC-01 ROM (Download)" start_selected="true"><pkg-ref id="org.volgastimme.stimmverk.sc01"/></choice>
+  <choice id="ssi263a" title="SSI-263A ROM (Download)" start_selected="true"><pkg-ref id="org.volgastimme.stimmverk.ssi263a"/></choice>
   <choice id="shared" title="STIMMVERK resources" visible="false" selected="true"><pkg-ref id="org.volgastimme.stimmverk.shared"/></choice>
   <pkg-ref id="org.volgastimme.stimmverk.vst" version="1.0">vst.pkg</pkg-ref>
   <pkg-ref id="org.volgastimme.stimmverk.au" version="1.0">au.pkg</pkg-ref>
