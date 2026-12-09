@@ -310,7 +310,7 @@ if(VOICE_BUILD_PLUGIN)
             # The SDK normally leaves a symlink to the separately installed VST3.
             # Embed a real bundle so the component is self-contained.
             add_custom_command(TARGET StimmverkAU POST_BUILD
-                COMMAND ${CMAKE_COMMAND} -E rm -f "$<TARGET_BUNDLE_DIR:StimmverkAU>/Contents/Resources/plugin.vst3"
+                COMMAND ${CMAKE_COMMAND} -E rm -rf "$<TARGET_BUNDLE_DIR:StimmverkAU>/Contents/Resources/plugin.vst3"
                 COMMAND ${CMAKE_COMMAND} -E copy_directory "$<TARGET_BUNDLE_DIR:Stimmverk>" "$<TARGET_BUNDLE_DIR:StimmverkAU>/Contents/Resources/plugin.vst3")
         endif()
     else()
