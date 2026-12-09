@@ -306,7 +306,7 @@ if(VOICE_BUILD_PLUGIN)
                 BUNDLE_IDENTIFIER org.volgastimme.stimmverk.au
                 INFO_PLIST_TEMPLATE "${CMAKE_CURRENT_SOURCE_DIR}/macos/au-info.plist"
                 VST3_PLUGIN_TARGET Stimmverk)
-            set_target_properties(StimmverkAU PROPERTIES CXX_STANDARD 20 OBJCXX_STANDARD 20)
+            set_target_properties(StimmverkAU PROPERTIES CXX_STANDARD 23 OBJCXX_STANDARD 23)
             # The SDK normally leaves a symlink to the separately installed VST3.
             # Embed a real bundle so the component is self-contained.
             add_custom_command(TARGET StimmverkAU POST_BUILD
