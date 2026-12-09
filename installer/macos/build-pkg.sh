@@ -15,7 +15,7 @@ cp "$repo"/presets/*.vstpreset "$work/shared/Library/Audio/Presets/VST3/Volgasti
 python3 "$repo/tools/macos_presets.py" "$repo/presets" "$work/shared/Library/Audio/Presets/Volgastimme/Stimmverk"
 cp "$repo/installer/macos/install-rom.sh" "$base/tools/"
 xcrun clang -Os -arch arm64 -arch x86_64 -mmacosx-version-min=11.0 "$repo/installer/macos/decode-ssi.c" -o "$base/tools/decode-ssi"
-lipo -verify_arch arm64 x86_64 "$base/tools/decode-ssi"
+lipo "$base/tools/decode-ssi" -verify_arch arm64 x86_64
 sign_flags=()
 if [[ -n ${MACOS_APP_IDENTITY:-} ]]; then sign_flags=(--options runtime --timestamp); fi
 codesign --force --sign "${MACOS_APP_IDENTITY:--}" "${sign_flags[@]}" "$base/tools/decode-ssi"
