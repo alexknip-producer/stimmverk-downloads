@@ -131,8 +131,8 @@ jobs:
             mv "$pkg" dist/Stimmverk-macOS-Universal.pkg
             notarized=true
           fi
-          shasum -a 256 dist/*.pkg dist/Stimmverk-macOS-Source.zip > dist/SHA256SUMS.txt
-          printf '{"commit":"%s","run_id":"%s","sdk":"%s","notarized":%s}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" '3cdf9ca5d1f5b1b21e0a86832aa4abe55607bd96' "$notarized" > dist/BUILD-INFO.json
+          (cd dist && shasum -a 256 ./*.pkg Stimmverk-macOS-Source.zip > SHA256SUMS.txt)
+          printf '{"commit":"%s","source_commit":"%s","run_id":"%s","sdk":"%s","notarized":%s}\n' "$GITHUB_SHA" "$(cat SOURCE-COMMIT)" "$GITHUB_RUN_ID" '3cdf9ca5d1f5b1b21e0a86832aa4abe55607bd96' "$notarized" > dist/BUILD-INFO.json
       - name: Upload test build
         uses: actions/upload-artifact@v4
         with:
