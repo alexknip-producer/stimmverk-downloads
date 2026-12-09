@@ -1,0 +1,140 @@
+name: STIMMVERK macOS
+on:
+  push:
+    branches: [build-source]
+    paths-ignore:
+      - '.github/workflows/stimmverk-windows.yml'
+  workflow_dispatch:
+concurrency:
+  group: macos-build-source
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        id: sdks
+        with:
+          path: |
+            ~/stimm-ci-sdk/vst3sdk
+            ~/stimm-ci-sdk/AudioUnitSDK
+          key: macos-sdk-3cdf9ca-bd98b31
+      - name: Fetch pinned SDKs
+        if: steps.sdks.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p "$HOME/stimm-ci-sdk"
+          git clone --recurse-submodules https://github.com/steinbergmedia/vst3sdk.git "$HOME/stimm-ci-sdk/vst3sdk"
+          git -C "$HOME/stimm-ci-sdk/vst3sdk" checkout 3cdf9ca5d1f5b1b21e0a86832aa4abe55607bd96
+          git -C "$HOME/stimm-ci-sdk/vst3sdk" submodule update --init --recursive
+          git clone https://github.com/apple/AudioUnitSDK.git "$HOME/stimm-ci-sdk/AudioUnitSDK"
+          git -C "$HOME/stimm-ci-sdk/AudioUnitSDK" checkout bd98b31feff57a15989fcfab4cd86dc63382b1ac
+      - name: Configure Universal 2
+        run: >-
+          cmake -S vst3 -B build -G Xcode
+          -DVST3_SDK_ROOT="$HOME/stimm-ci-sdk/vst3sdk"
+          -DSMTG_AUDIOUNIT_SDK_PATH="$HOME/stimm-ci-sdk/AudioUnitSDK"
+          -DSTIMMVERK_BUILD_AU=ON
+          -DSMTG_CODE_SIGN_IDENTITY_MAC=-
+          -DCMAKE_OSX_ARCHITECTURES='arm64;x86_64'
+          -DCMAKE_OSX_DEPLOYMENT_TARGET=11.0
+          -DCMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_ALLOWED=NO
+      - name: Build plug-in and AU wrapper
+        run: |
+          mkdir -p "$HOME/Library/Audio/Plug-Ins/Components"
+          cmake --build build --config Release --target StimmverkAU --parallel 3
+      - name: Build tests and validator
+        run: cmake --build build --config Release --parallel 3
+      - name: CTest
+        run: |
+          ctest --test-dir build -C Release --output-on-failure
+          mkdir -p build/Release/roms
+          curl -fsSL https://raw.githubusercontent.com/hasseily/appletini-one/8473af3a763c56f16138368d41b43b78a7c3bf01/hdl/apple/ssi263_sc02_rom.mem -o "$RUNNER_TEMP/ssi263.mem"
+          echo "7bc71f63ec2019a9bbddd7d791b5f7dc58dff44b24e66037d045f5d60a019c11  $RUNNER_TEMP/ssi263.mem" | shasum -a 256 -c
+          python3 -c 'import sys; from pathlib import Path; s=Path(sys.argv[1]).read_text().splitlines(); b=bytes.fromhex("".join(x.strip() for x in s if x.strip() and not x.strip().startswith("//"))); assert len(b)==512; Path(sys.argv[2]).write_bytes(b)' "$RUNNER_TEMP/ssi263.mem" build/Release/roms/ssi263a.bin
+          echo "101d129a5f104e6190f2eca518bbf9ef65bf4ff92684d29eba56d9641aa02b0a  build/Release/roms/ssi263a.bin" | shasum -a 256 -c
+          trap 'rm -rf build/Release/roms' EXIT
+          ctest --test-dir build -C Release -R '^sc02$' --output-on-failure
+      - name: Validator
+        run: build/bin/Release/validator build/VST3/Release/Stimmverk.vst3
+      - name: Check architectures
+        run: |
+          while IFS= read -r -d '' binary; do
+            if file -b "$binary" | grep -q 'Mach-O'; then lipo "$binary" -verify_arch arm64 x86_64; fi
+          done < <(find build/VST3/Release/Stimmverk.vst3 build/VST3/Release/Stimmverk.component -type f -print0)
+      - name: AU validation
+        run: |
+          mkdir -p "$HOME/Library/Audio/Plug-Ins/Components"
+          rm -rf "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
+          ditto build/VST3/Release/Stimmverk.component "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
+          codesign --force --deep --sign - "$HOME/Library/Audio/Plug-Ins/Components/Stimmverk.component"
+          killall -9 AudioComponentRegistrar 2>/dev/null || true
+          for attempt in {1..15}; do
+            if auval -a | grep -q 'aumu Stvk Vlgs'; then break; fi
+            sleep 2
+          done
+          auval -v aumu Stvk Vlgs
+      - name: Configure optional Developer ID signing
+        env:
+          P12_BASE64: ${{ secrets.MACOS_DEVELOPER_ID_P12 }}
+          P12_PASSWORD: ${{ secrets.MACOS_DEVELOPER_ID_P12_PASSWORD }}
+          APP_IDENTITY: ${{ secrets.MACOS_APP_IDENTITY }}
+          INSTALLER_IDENTITY: ${{ secrets.MACOS_INSTALLER_IDENTITY }}
+        run: |
+          if [[ -n "$P12_BASE64$P12_PASSWORD$APP_IDENTITY$INSTALLER_IDENTITY" ]]; then
+            test -n "$P12_BASE64"
+            test -n "$P12_PASSWORD" && test -n "$APP_IDENTITY" && test -n "$INSTALLER_IDENTITY"
+            keychain="$RUNNER_TEMP/stimmverk-signing.keychain-db"
+            password="$(openssl rand -hex 24)"
+            printf %s "$P12_BASE64" | base64 -D > "$RUNNER_TEMP/identity.p12"
+            security create-keychain -p "$password" "$keychain"
+            security unlock-keychain -p "$password" "$keychain"
+            security import "$RUNNER_TEMP/identity.p12" -k "$keychain" -P "$P12_PASSWORD" -T /usr/bin/codesign -T /usr/bin/productbuild
+            security set-key-partition-list -S apple-tool:,apple:,codesign: -s -k "$password" "$keychain"
+            security list-keychains -d user -s "$keychain"
+            rm -f "$RUNNER_TEMP/identity.p12"
+            echo "MACOS_APP_IDENTITY=$APP_IDENTITY" >> "$GITHUB_ENV"
+            echo "MACOS_INSTALLER_IDENTITY=$INSTALLER_IDENTITY" >> "$GITHUB_ENV"
+          fi
+      - name: Create test package
+        run: |
+          identity="${MACOS_APP_IDENTITY:--}"
+          sign_flags=()
+          if [[ "$identity" != - ]]; then sign_flags=(--options runtime --timestamp); fi
+          codesign --force --sign "$identity" "${sign_flags[@]}" build/VST3/Release/Stimmverk.vst3
+          codesign --force --sign "$identity" "${sign_flags[@]}" build/VST3/Release/Stimmverk.component/Contents/Resources/plugin.vst3
+          codesign --force --sign "$identity" "${sign_flags[@]}" build/VST3/Release/Stimmverk.component
+          mkdir -p dist
+          installer/macos/build-pkg.sh "$PWD/build" "$PWD/dist"
+          pkgutil --check-signature dist/*.pkg || true
+      - name: Archive corresponding sources
+        run: |
+          python3 tools/macos_source_archive.py --sdk "$HOME/stimm-ci-sdk/vst3sdk" --au-sdk "$HOME/stimm-ci-sdk/AudioUnitSDK" --output dist/Stimmverk-macOS-Source.zip
+      - name: Test installer choices
+        run: installer/macos/test-pkg.sh "$PWD/dist/Stimmverk-macOS-Universal-UNNOTARIZED.pkg"
+      - name: Optional notarization and checksums
+        env:
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          APPLE_APP_PASSWORD: ${{ secrets.APPLE_APP_PASSWORD }}
+        run: |
+          notarized=false
+          pkg=dist/Stimmverk-macOS-Universal-UNNOTARIZED.pkg
+          if [[ -n "$APPLE_ID$APPLE_TEAM_ID$APPLE_APP_PASSWORD" ]]; then
+            test -n "${MACOS_INSTALLER_IDENTITY:-}" && test -n "${MACOS_APP_IDENTITY:-}"
+            test -n "$APPLE_ID" && test -n "$APPLE_TEAM_ID" && test -n "$APPLE_APP_PASSWORD"
+            xcrun notarytool submit "$pkg" --apple-id "$APPLE_ID" --team-id "$APPLE_TEAM_ID" --password "$APPLE_APP_PASSWORD" --wait
+            xcrun stapler staple "$pkg"
+            mv "$pkg" dist/Stimmverk-macOS-Universal.pkg
+            notarized=true
+          fi
+          (cd dist && shasum -a 256 ./*.pkg Stimmverk-macOS-Source.zip > SHA256SUMS.txt)
+          printf '{"commit":"%s","source_commit":"%s","run_id":"%s","sdk":"%s","notarized":%s}\n' "$GITHUB_SHA" "$(cat SOURCE-COMMIT)" "$GITHUB_RUN_ID" '3cdf9ca5d1f5b1b21e0a86832aa4abe55607bd96' "$notarized" > dist/BUILD-INFO.json
+      - name: Upload test build
+        uses: actions/upload-artifact@v4
+        with:
+          name: Stimmverk-macOS-UNNOTARIZED
+          path: dist/
