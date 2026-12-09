@@ -1,0 +1,137 @@
+# word	model	phonemes (/ starts the next syllable)	optional articulation settings
+sechs	all	Z EH K S
+secks	all	Z EH K S
+sieben	all	Z I / B E N
+sieben	VT06	S I / B E N	locus=3,2,13,10,0
+zieben	VT06	S I / B E N	locus=3,2,13,10,0
+wir	SV02	V I UH
+sind	SV02	Z IH N T
+roboter	SV02		syllable=0,0,0,0,0,0,0,0	syllable=0,0,0,0,0,0,0,0	syllable=9,0,0,0,0,0,0,0
+vier	all	F I AX
+vier	VT06	F I AX	locus=15,9,7,6,60	syllable=0,0,0,0,0,0,1,0
+vier	SV02	F I UH	syllable=0,0,0,0,0,0,1,0
+eins	all	A I N S
+eins	VT06	A IH N S	locus=7,6,12,9,0
+zwei	all	TS V A I
+zwei	VT06	TS V A IH	locus=7,6,12,9,8
+drei	all	D RT A I
+drei	VT06	D RT A IH	locus=7,6,12,9,8
+fuenf	all	F UJ N F
+fuenf	VT06		locus=6,2,9,6,0
+acht	all	A X T
+hallo	all	H A / L O
+bitte	all	B IH / T AX
+danke	all	D A NG / K AX
+guten	all	G U / T AX N
+tag	all	T A K
+abend	all	A / B AX N T
+nacht	all	N A X T
+nicht	all	N IH X T
+zeit	all	TS A I T
+musik	all	M U / Z I K
+null	all	N UH L
+ein	all	A I N
+neun	all	N O I N
+elf	all	EH L F
+zwoelf	all	TS V ER L F
+zehn	all	TS E N	long_e=1
+dreizehn	all	D RT A I / TS E N	long_e=1
+vierzehn	all	F IH RT / TS E N	long_e=1
+fuenfzehn	all	F UJ N F / TS E N	long_e=1
+sechzehn	all	Z EH X / TS E N	long_e=1
+siebzehn	all	Z I P / TS E N	long_e=1
+achtzehn	all	A X / TS E N	long_e=1
+neunzehn	all	N O I N / TS E N	long_e=1
+zwanzig	all	TS V A N / TS IH X	final_ich=1
+einundzwanzig	all	A I N / UH N T / TS V A N / TS IH X	final_ich=1
+zweiundzwanzig	all	TS V A I / UH N T / TS V A N / TS IH X	final_ich=1
+dreiundzwanzig	all	D RT A I / UH N T / TS V A N / TS IH X	final_ich=1
+vierundzwanzig	all	F I AX / UH N T / TS V A N / TS IH X	final_ich=1
+fuenfundzwanzig	all	F UJ N F / UH N T / TS V A N / TS IH X	final_ich=1
+sechsundzwanzig	all	Z EH K S / UH N T / TS V A N / TS IH X	final_ich=1
+siebenundzwanzig	all	Z I / B AX N / UH N T / TS V A N / TS IH X	final_ich=1
+achtundzwanzig	all	A X T / UH N T / TS V A N / TS IH X	final_ich=1
+neunundzwanzig	all	N O I N / UH N T / TS V A N / TS IH X	final_ich=1
+dreissig	all	D RT A I / S IH X	final_ich=1
+einunddreissig	all	A I N / UH N T / D RT A I / S IH X	final_ich=1
+zweiunddreissig	all	TS V A I / UH N T / D RT A I / S IH X	final_ich=1
+dreiunddreissig	all	D RT A I / UH N T / D RT A I / S IH X	final_ich=1
+vierunddreissig	all	F I AX / UH N T / D RT A I / S IH X	final_ich=1
+fuenfunddreissig	all	F UJ N F / UH N T / D RT A I / S IH X	final_ich=1
+sechsunddreissig	all	Z EH K S / UH N T / D RT A I / S IH X	final_ich=1
+siebenunddreissig	all	Z I / B AX N / UH N T / D RT A I / S IH X	final_ich=1
+achtunddreissig	all	A X T / UH N T / D RT A I / S IH X	final_ich=1
+neununddreissig	all	N O I N / UH N T / D RT A I / S IH X	final_ich=1
+vierzig	all	F IH RT / TS IH X	final_ich=1
+einundvierzig	all	A I N / UH N T / F IH RT / TS IH X	final_ich=1
+zweiundvierzig	all	TS V A I / UH N T / F IH RT / TS IH X	final_ich=1
+dreiundvierzig	all	D RT A I / UH N T / F IH RT / TS IH X	final_ich=1
+vierundvierzig	all	F I AX / UH N T / F IH RT / TS IH X	final_ich=1
+fuenfundvierzig	all	F UJ N F / UH N T / F IH RT / TS IH X	final_ich=1
+sechsundvierzig	all	Z EH K S / UH N T / F IH RT / TS IH X	final_ich=1
+siebenundvierzig	all	Z I / B AX N / UH N T / F IH RT / TS IH X	final_ich=1
+achtundvierzig	all	A X T / UH N T / F IH RT / TS IH X	final_ich=1
+neunundvierzig	all	N O I N / UH N T / F IH RT / TS IH X	final_ich=1
+fuenfzig	all	F UJ N F / TS IH X	final_ich=1
+einundfuenfzig	all	A I N / UH N T / F UJ N F / TS IH X	final_ich=1
+zweiundfuenfzig	all	TS V A I / UH N T / F UJ N F / TS IH X	final_ich=1
+dreiundfuenfzig	all	D RT A I / UH N T / F UJ N F / TS IH X	final_ich=1
+vierundfuenfzig	all	F I AX / UH N T / F UJ N F / TS IH X	final_ich=1
+fuenfundfuenfzig	all	F UJ N F / UH N T / F UJ N F / TS IH X	final_ich=1
+sechsundfuenfzig	all	Z EH K S / UH N T / F UJ N F / TS IH X	final_ich=1
+siebenundfuenfzig	all	Z I / B AX N / UH N T / F UJ N F / TS IH X	final_ich=1
+achtundfuenfzig	all	A X T / UH N T / F UJ N F / TS IH X	final_ich=1
+neunundfuenfzig	all	N O I N / UH N T / F UJ N F / TS IH X	final_ich=1
+sechzig	all	Z EH X / TS IH X	final_ich=1
+einundsechzig	all	A I N / UH N T / Z EH X / TS IH X	final_ich=1
+zweiundsechzig	all	TS V A I / UH N T / Z EH X / TS IH X	final_ich=1
+dreiundsechzig	all	D RT A I / UH N T / Z EH X / TS IH X	final_ich=1
+vierundsechzig	all	F I AX / UH N T / Z EH X / TS IH X	final_ich=1
+fuenfundsechzig	all	F UJ N F / UH N T / Z EH X / TS IH X	final_ich=1
+sechsundsechzig	all	Z EH K S / UH N T / Z EH X / TS IH X	final_ich=1
+siebenundsechzig	all	Z I / B AX N / UH N T / Z EH X / TS IH X	final_ich=1
+achtundsechzig	all	A X T / UH N T / Z EH X / TS IH X	final_ich=1
+neunundsechzig	all	N O I N / UH N T / Z EH X / TS IH X	final_ich=1
+siebzig	all	Z I P / TS IH X	final_ich=1
+einundsiebzig	all	A I N / UH N T / Z I P / TS IH X	final_ich=1
+zweiundsiebzig	all	TS V A I / UH N T / Z I P / TS IH X	final_ich=1
+dreiundsiebzig	all	D RT A I / UH N T / Z I P / TS IH X	final_ich=1
+vierundsiebzig	all	F I AX / UH N T / Z I P / TS IH X	final_ich=1
+fuenfundsiebzig	all	F UJ N F / UH N T / Z I P / TS IH X	final_ich=1
+sechsundsiebzig	all	Z EH K S / UH N T / Z I P / TS IH X	final_ich=1
+siebenundsiebzig	all	Z I / B AX N / UH N T / Z I P / TS IH X	final_ich=1
+achtundsiebzig	all	A X T / UH N T / Z I P / TS IH X	final_ich=1
+neunundsiebzig	all	N O I N / UH N T / Z I P / TS IH X	final_ich=1
+achtzig	all	A X / TS IH X	final_ich=1
+einundachtzig	all	A I N / UH N T / A X / TS IH X	final_ich=1
+zweiundachtzig	all	TS V A I / UH N T / A X / TS IH X	final_ich=1
+dreiundachtzig	all	D RT A I / UH N T / A X / TS IH X	final_ich=1
+vierundachtzig	all	F I AX / UH N T / A X / TS IH X	final_ich=1
+fuenfundachtzig	all	F UJ N F / UH N T / A X / TS IH X	final_ich=1
+sechsundachtzig	all	Z EH K S / UH N T / A X / TS IH X	final_ich=1
+siebenundachtzig	all	Z I / B AX N / UH N T / A X / TS IH X	final_ich=1
+achtundachtzig	all	A X T / UH N T / A X / TS IH X	final_ich=1
+neunundachtzig	all	N O I N / UH N T / A X / TS IH X	final_ich=1
+neunzig	all	N O I N / TS IH X	final_ich=1
+einundneunzig	all	A I N / UH N T / N O I N / TS IH X	final_ich=1
+zweiundneunzig	all	TS V A I / UH N T / N O I N / TS IH X	final_ich=1
+dreiundneunzig	all	D RT A I / UH N T / N O I N / TS IH X	final_ich=1
+vierundneunzig	all	F I AX / UH N T / N O I N / TS IH X	final_ich=1
+fuenfundneunzig	all	F UJ N F / UH N T / N O I N / TS IH X	final_ich=1
+sechsundneunzig	all	Z EH K S / UH N T / N O I N / TS IH X	final_ich=1
+siebenundneunzig	all	Z I / B AX N / UH N T / N O I N / TS IH X	final_ich=1
+achtundneunzig	all	A X T / UH N T / N O I N / TS IH X	final_ich=1
+neunundneunzig	all	N O I N / UH N T / N O I N / TS IH X	final_ich=1
+hundert	all	H UH N / D AX T
+tausend	all	T A U / Z AX N T
+radioaktive	VT06		coda_air_phone=29	coda_air_ms=50
+meine	VT06	M A IH / N AX	locus=7,4,11,6,12	syllable=0,0,0,0,0,0,1,0	syllable=0,0,0,0,0,0,0,0
+heute	VT06	H AO UJ / T E	locus=6,2,9,5,240	syllable=0,0,0,0,0,0,1,0	syllable=0,0,0,0,0,0,0,0
+kraftwerk	VT06		coda_air_phone=33	coda_air_ms=155
+# Preserve established readings formerly supplied by the German reader.
+durch	all	D U RT X
+herren	all	H E / RT E N
+sonne	all	S O N / N E
+stopp	all	SH T O P P
+da	SV02	D A
+zwar	SV02	TS V A RT

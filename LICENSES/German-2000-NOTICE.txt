@@ -1,0 +1,16 @@
+German base dictionary (dictionaries/german-base.tsv)
+
+1,777 words were selected from the German 2018 subtitle frequency list by
+FrequencyWords (Hermit Dave, OpenSubtitles data); 223 additional words came
+from the supplied Stimmverk German 2000 package.
+https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/de/de_50k.txt
+
+The adapted German base dataset is distributed under Creative Commons
+Attribution-ShareAlike 4.0 International:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The supplied package used German eSpeak 1.48.15 pronunciations and mapped
+them to Stimmverk phones. This adaptation stores normalized keys, syllable
+breaks, primary stress and per-phone timing and articulation masks in an
+external TSV, with corrected readings for Buch and Bücher.
+https://espeak.sourceforge.net/

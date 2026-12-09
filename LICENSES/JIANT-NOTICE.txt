@@ -1,0 +1,10 @@
+The VOICE model in Stimmverk draws on JIANT, including adapted synthesis
+and articulation code from the V10.7.16 preview. The VST3 instrument,
+its editor and its performance controls were developed for Stimmverk.
+
+JIANT components:
+Copyright (C) 2026 Leo Kuroshita (@kurogedelic), Hügelton Instruments.
+SPDX-License-Identifier: GPL-3.0-only
+Upstream: https://github.com/juanjiant-bit/JIANT/tree/4815517085a828e5261f8d4125292adb24962ee7
+Stimmverk source: https://github.com/alexknip-producer/Stimmverk
+The GPL version 3 license text accompanies this notice in LICENSE.

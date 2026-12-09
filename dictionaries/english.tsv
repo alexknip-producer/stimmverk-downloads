@@ -1,0 +1,19 @@
+# word	model	phonemes (/ starts the next syllable)	optional articulation settings
+camera	all	K A / M E / RA A
+camera	SV02		syllable=12,0,0,29,1,1,0,0	syllable=28,55,12,0,0,0,0,0	syllable=27,29,28,0,0,0,0,6
+creates	all	K RA I / E IH T S
+decay	all	D I / K E IH
+man	all	M EN_AE_BACK N
+man	VT06		target_phone=9	target_profile=62
+message	all	M EH / S IH J
+radioactive	all	RA E IH / D I / O UH / AE K / T IH V
+the	VT06		noise_phone=42	dental_ms=65	noise_limit_hz=4750
+uranium	all	Y U / RA EH / N I / U M
+vision	all	V IH / ZH AX N
+through	VT06	TH RA U
+ray	VT06	RA E IH
+hello	VT06	H EH / L O UH	locus=8,8,9,10,0
+enter	VT06		locus=8,8,9,10,0
+air	VT06	E IH RA
+eff	VT06	EH F
+ess	VT06	EH S

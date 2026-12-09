@@ -1,0 +1,2004 @@
+# German 2000; word selection adapted from FrequencyWords (CC BY-SA 4.0).
+# https://github.com/hermitdave/FrequencyWords | https://creativecommons.org/licenses/by-sa/4.0/
+# German eSpeak 1.48.15 readings adapted to Stimmverk. See LICENSES/German-2000-NOTICE.txt.
+# key	phones (/ starts a syllable)	primary stress (1-based)	ich mask	long vowel mask (decimal, bit 0 = first phone)
+ab	A P	1	0	0
+abendessen	AA / B AX N / D EH / S AX N	1	0	1
+aber	AA / B ER	1	0	1
+abgesehen	A P / G AX / Z E / AX N	1	0	32
+absolut	A P / Z O / L U T	2	0	40
+ach	A X	1	0	0
+achtung	A X / T UH NG	1	0	0
+adresse	A D / RT EH / S AX	1	0	0
+aeh	EH	1	0	1
+aehm	EH M	1	0	1
+aehnlich	EH N / L IH X	1	16	1
+aendern	EH N / D ER N	1	0	0
+aerger	EH RT / G ER	1	0	0
+agent	A / G EH N T	2	0	0
+ah	AA	1	0	1
+aha	AA / AA	1	0	3
+ahnung	AA / N UH NG	1	0	1
+akkord	A / K AO RT T	1	0	0
+akkorde	A / K AO RT / D AX	1	0	0
+akkordfolge	A / K AO RT T / F AO L / G AX	1	0	0
+akustik	A / K UH / S T I K	2	0	32
+akustisch	A / K UH / S T IH SH	2	0	0
+al	AA L	1	0	1
+all	A L	1	0	0
+alle	A / L AX	1	0	0
+allein	A / L A IH N	2	0	0
+alleine	A / L A IH / N AX	2	0	0
+allem	A / L AX M	1	0	0
+allen	A / L AX N	1	0	0
+aller	A / L ER	1	0	0
+allerdings	A / L ER / D IH NG S	1	0	0
+alles	A / L AX S	1	0	0
+als	A L S	1	0	0
+also	A L / Z O	1	0	8
+alt	A L T	1	0	0
+alte	A L / T AX	1	0	0
+alten	A L / T AX N	1	0	0
+alter	A L / T ER	1	0	0
+am	A M	1	0	0
+amerikaner	AA / M E / RT I / K AA / N ER	4	0	84
+an	A N	1	0	0
+analog	A / N A / L O K	3	0	16
+analoges	A / N A / L O / G AX S	3	0	16
+analyse	A / N AA / L UJ / Z AX	2	0	16
+andere	A N / D AX / RT AX	1	0	0
+anderen	A N / D AX / RT AX N	1	0	0
+anderer	A N / D AX / RT ER	1	0	0
+anderes	A N / D AX / RT AX S	1	0	0
+anders	A N / D ER S	1	0	0
+anfang	A N / F A NG	1	0	0
+anfangen	A N / F A / NG AX N	1	0	0
+anfangston	A N / F A NG / S T O N	1	0	128
+angebot	A N / G AX / B O T	1	0	32
+angefangen	A N / G AX / F A / NG AX N	1	0	0
+angegriffen	A N / G AX G / RT IH / F AX N	1	0	0
+angerufen	A N / G AX / RT U / F AX N	1	0	32
+angetan	A N / G AX / T AA N	1	0	32
+angriff	A N G / RT IH F	1	0	0
+angst	A NG S T	1	0	0
+anruf	A N / RT U F	1	0	8
+anrufen	A N / RT U / F AX N	1	0	8
+ans	A N S	1	0	0
+anscheinend	A N / SH A IH / N AX N T	1	0	0
+anschlag	A N / SH L AA K	1	0	16
+ansehen	A N / Z E / AX N	1	0	8
+antwort	A N T / V AO RT T	1	0	0
+antworten	A N T / V AO RT / T AX N	1	0	0
+anwalt	A N / V A L T	1	0	0
+arbeit	A RT / B A IH T	1	0	0
+arbeite	A RT / B A IH / T AX	1	0	0
+arbeiten	A RT / B A IH / T AX N	1	0	0
+arbeitet	A RT / B A IH / T AX T	1	0	0
+arm	A RT M	1	0	0
+arme	A RT / M AX	1	0	0
+armee	A RT / M E	1	0	8
+armen	A RT / M AX N	1	0	0
+arpeggio	A RT / P EH / G IH / O	1	0	64
+arrangement	A / RT A / NG E / M EH N T	4	0	16
+arsch	A RT SH	1	0	0
+arschloch	A RT / SH L AO X	1	0	0
+art	AA RT T	1	0	1
+arzt	A RT TS T	1	0	0
+atmen	A T / M AX N	1	0	0
+au	A UH	1	0	0
+auch	A UH X	1	0	0
+auf	A UH F	1	0	0
+aufgabe	A UH F / G AA / B AX	1	0	16
+aufgeben	A UH F / G E / B AX N	1	0	16
+aufhalten	A UH F / H A L / T AX N	1	0	0
+aufhoeren	A UH F / H ER / RT AX N	1	0	16
+aufnahme	A UH F / N AA / M AX	1	0	16
+aufnahmegeraet	A UH F / N AA / M E / G AX / RT EH T	1	0	1104
+aufnahmen	A UH F / N AA / M AX N	1	0	16
+aufpassen	A UH F / P A / S AX N	1	0	0
+aufs	A UH F S	1	0	0
+auftrag	A UH F T / RT AA K	1	0	32
+auge	A UH / G AX	1	0	0
+augen	A UH / G AX N	1	0	0
+augenblick	A UH / G AX N / B L IH K	1	0	0
+aus	A UH S	1	0	0
+ausgaenge	A UH S / G EH / NG AX	1	0	0
+ausgang	A UH S / G A NG	1	0	0
+aussehen	A UH S / Z E / AX N	1	0	16
+ausser	A UH / S ER	1	0	0
+ausserdem	A UH / S ER / D E M	1	0	32
+aussieht	A UH S / Z I T	1	0	16
+auto	A UH / T O	1	0	8
+autos	A UH / T O S	1	0	8
+bad	B AA T	1	0	2
+bald	B A L T	1	0	0
+ball	B A L	1	0	0
+band	B A N T	1	0	0
+bank	B A NG K	1	0	0
+bar	B AA RT	1	0	2
+bass	B A S	1	0	0
+bassgitarre	B A S / G I / T A / RT AX	1	0	16
+basslinie	B A / S L I / N IH / AX	1	0	16
+bat	B AA T	1	0	2
+bauen	B A UH / AX N	1	0	0
+baum	B A UH M	1	0	0
+beats	B AX / AA TS	2	0	4
+bedeuten	B AX / D AO ER / T AX N	2	0	0
+bedeutet	B AX / D AO ER / T AX T	2	0	0
+beeil	B AX / A IH L	2	0	0
+beenden	B AX / EH N / D AX N	2	0	0
+befehl	B AX / F E L	2	0	8
+befehle	B AX / F E / L AX	2	0	8
+beginnen	B AX / G IH / N AX N	2	0	0
+beginnt	B AX / G IH N T	2	0	0
+begleitung	B AX G / L A IH / T UH NG	2	0	0
+behalten	B AX / H A L / T AX N	2	0	0
+behandelt	B AX / H A N / D AX L T	2	0	0
+bei	B A IH	1	0	0
+beide	B A IH / D AX	1	0	0
+beiden	B A IH / D AX N	1	0	0
+beim	B A IH M	1	0	0
+bein	B A IH N	1	0	0
+beine	B A IH / N AX	1	0	0
+beispiel	B A IH / SH P I L	1	0	32
+bekam	B AX / K AA M	2	0	8
+bekannt	B AX / K A N T	2	0	0
+bekomme	B AX / K AO / M AX	2	0	0
+bekommen	B AX / K AO / M AX N	2	0	0
+bekommst	B AX / K AO M S T	2	0	0
+bekommt	B AX / K AO M T	2	0	0
+bemerkt	B AX / M EH RT K T	2	0	0
+benutzen	B AX / N UH / TS AX N	2	0	0
+benutzt	B AX / N UH TS T	2	0	0
+bereit	B AX / RT A IH T	2	0	0
+bereits	B AX / RT A IH TS	2	0	0
+bericht	B AX / RT IH X T	2	16	0
+beruhigen	B AX / RT U / IH / G AX N	2	0	8
+beschaeftigt	B AX / SH EH F / T IH X T	2	128	0
+bescheid	B AX / SH A IH T	2	0	0
+beschuetzen	B AX / SH UJ / TS AX N	2	0	0
+besonderes	B AX / Z AO N / D AX / RT AX S	2	0	0
+besonders	B AX / Z AO N / D ER S	2	0	0
+besorgen	B AX / Z AO RT / G AX N	2	0	0
+besorgt	B AX / Z AO RT K T	2	0	0
+besprechen	B AX SH P / RT EH / X AX N	2	64	0
+besser	B EH / S ER	1	0	0
+bessere	B EH / S AX / RT AX	1	0	0
+besseres	B EH / S AX / RT AX S	1	0	0
+beste	B EH / S T AX	1	0	0
+besteht	B AX / SH T E T	2	0	16
+besten	B EH / S T AX N	1	0	0
+bestimmt	B AX / SH T IH M T	2	0	0
+besuch	B AX / Z U X	2	0	8
+besuchen	B AX / Z U / X AX N	2	0	8
+betrunken	B AX T / RT UH NG / K AX N	2	0	0
+bett	B EH T	1	0	0
+bevor	B AX / F O RT	2	0	8
+bewegen	B AX / V E / G AX N	2	0	8
+bewegt	B AX / V E K T	2	0	8
+bewegung	B AX / V E / G UH NG	2	0	8
+beweis	B AX / V A IH S	2	0	0
+beweise	B AX / V A IH / Z AX	2	0	0
+beweisen	B AX / V A IH / Z AX N	2	0	0
+bezahlen	B AX / TS AA / L AX N	2	0	8
+bezahlt	B AX / TS AA L T	2	0	8
+beziehung	B AX / TS I / UH NG	2	0	8
+bier	B I RT	1	0	2
+bild	B IH L T	1	0	0
+bilder	B IH L / D ER	1	0	0
+billion	B IH L / Y O N	2	0	16
+billionen	B IH L / Y O / N AX N	2	0	16
+bin	B IH N	1	0	0
+bis	B IH S	1	0	0
+bisher	B IH S / H E RT	2	0	16
+bisschen	B IH S / X AX N	1	8	0
+bist	B IH S T	1	0	0
+bitten	B IH / T AX N	1	0	0
+bleib	B L A IH P	1	0	0
+bleibe	B L A IH / B AX	1	0	0
+bleiben	B L A IH / B AX N	1	0	0
+bleibst	B L A IH P S T	1	0	0
+bleibt	B L A IH P T	1	0	0
+blick	B L IH K	1	0	0
+bloed	B L ER T	1	0	4
+bloss	B L O S	1	0	4
+blumen	B L UH / M AX N	1	0	0
+blut	B L U T	1	0	4
+boden	B O / D AX N	1	0	2
+boese	B ER / Z AX	1	0	2
+bombe	B AO M / B AX	1	0	0
+boot	B O T	1	0	2
+bord	B AO RT T	1	0	0
+boss	B AO S	1	0	0
+brachte	B RT A X / T AX	1	0	0
+brauch	B RT A UH X	1	0	0
+brauche	B RT A UH / X AX	1	0	0
+brauchen	B RT A UH / X AX N	1	0	0
+brauchst	B RT A UH X S T	1	0	0
+braucht	B RT A UH X T	1	0	0
+brauchte	B RT A UH X / T AX	1	0	0
+brechen	B RT EH / X AX N	1	8	0
+brief	B RT I F	1	0	4
+bring	B RT IH NG	1	0	0
+bringe	B RT IH / NG AX	1	0	0
+bringen	B RT IH / NG AX N	1	0	0
+bringst	B RT IH NG S T	1	0	0
+bringt	B RT IH NG T	1	0	0
+bruder	B RT U / D ER	1	0	4
+bruecke	B RT UJ / K AX	1	0	0
+brueder	B RT UJ / D ER	1	0	4
+buch	B U X	1	0	2
+buecher	B UJ / X AX	1	4	2
+buehne	B UJ / N AX	1	0	2
+buehnentechnik	B UJ / N AX N / T EH X / N I K	1	128	514
+buero	B UJ / RT O	1	0	10
+bullen	B UH / L AX N	1	0	0
+bus	B UH S	1	0	0
+chance	SH AA / S AX	1	0	0
+chef	SH EH F	1	0	0
+chorus	K O / RT UH S	1	0	2
+chuck	X UH K	1	1	0
+club	K L U P	1	0	4
+college	K AO / L E / G AX	2	0	8
+da	D AA	1	0	2
+dabei	D AA / B A IH	2	0	2
+dach	D A X	1	0	0
+dachte	D A X / T AX	1	0	0
+dachten	D A X / T AX N	1	0	0
+dafuer	D AA / F UJ RT	2	0	2
+dagegen	D A / G E / G AX N	2	0	8
+daher	D AA / H EH RT	2	0	2
+dahin	D AA / H IH N	2	0	2
+damals	D AA / M AA L S	1	0	8
+dame	D AA / M AX	1	0	2
+damen	D AA / M AX N	1	0	2
+damit	D AA / M IH T	2	0	2
+dan	D AA N	1	0	2
+danach	D A / N A X	2	0	0
+dank	D A NG K	1	0	0
+dankbar	D A NG K / B AA RT	1	0	32
+danken	D A NG / K AX N	1	0	0
+dann	D A N	1	0	0
+daran	D AA / RT A N	2	0	2
+darauf	D AA / RT A UH F	2	0	2
+daraus	D AA / RT A UH S	2	0	2
+darf	D A RT F	1	0	0
+darfst	D A RT F S T	1	0	0
+darin	D AA / RT IH N	2	0	2
+darueber	D AA / RT UJ / B ER	2	0	10
+darum	D AA / RT UH M	2	0	2
+das	D A S	1	0	0
+dass	D A S	1	0	0
+dasselbe	D A S / Z EH L / B AX	2	0	0
+dauern	D A UH / ER N	1	0	0
+dauert	D A UH / ER T	1	0	0
+davon	D AA / F AO N	2	0	2
+davor	D AA / F O RT	2	0	10
+dazu	D AA / TS U	2	0	10
+de	D E	1	0	2
+dein	D A IH N	1	0	0
+deine	D A IH / N AX	1	0	0
+deinem	D A IH / N AX M	1	0	0
+deinen	D A IH / N AX N	1	0	0
+deiner	D A IH / N ER	1	0	0
+deines	D A IH / N AX S	1	0	0
+delay	D E / L EH / IH	1	0	2
+dem	D E M	1	0	2
+den	D E N	1	0	2
+denen	D E / N AX N	1	0	2
+denk	D EH NG K	1	0	0
+denke	D EH NG / K AX	1	0	0
+denken	D EH NG / K AX N	1	0	0
+denkst	D EH NG K S T	1	0	0
+denkt	D EH NG K T	1	0	0
+denn	D EH N	1	0	0
+der	D EH RT	1	0	0
+deren	D E / RT AX N	1	0	2
+des	D EH S	1	0	0
+deshalb	D EH S / H A L P	2	0	0
+dessen	D EH / S AX N	1	0	0
+deswegen	D EH S / V E / G AX N	1	0	16
+deutsche	D AO ER / CH AX	1	0	0
+dich	D IH X	1	4	0
+die	D I	1	0	2
+dies	D I S	1	0	2
+diese	D I / Z AX	1	0	2
+diesem	D I / Z AX M	1	0	2
+diesen	D I / Z AX N	1	0	2
+dieser	D I / Z ER	1	0	2
+dieses	D I / Z AX S	1	0	2
+diesmal	D I / S M AA L	1	0	18
+digitale	D I / G I / T AA / L AX	3	0	42
+digitaler	D I / G I / T AA / L ER	3	0	42
+digitales	D I / G I / T AA / L AX S	3	0	42
+ding	D IH NG	1	0	0
+dinge	D IH / NG AX	1	0	0
+dir	D I RT	1	0	2
+direkt	D I / RT EH K T	2	0	2
+direktaufnahme	D I / RT EH K / T A UH F / N AA / M AX	1	0	1026
+dissonanz	D IH / S O / N A N TS	1	0	8
+doch	D AO X	1	0	0
+doktor	D AO K / T O RT	1	0	16
+don	D O N	1	0	2
+doppeltakt	D AO / P AX L / T A K T	1	0	0
+dorf	D AO RT F	1	0	0
+dort	D AO RT T	1	0	0
+dorthin	D AO RT T / H IH N	1	0	0
+dran	D RT AA N	1	0	4
+drauf	D RT A UH F	1	0	0
+draussen	D RT A UH / S AX N	1	0	0
+drehen	D RT E / AX N	1	0	4
+drin	D RT I N	1	0	4
+dringend	D RT IH / NG AX N T	1	0	0
+drinnen	D RT IH / N AX N	1	0	0
+drogen	D RT O / G AX N	1	0	4
+druck	D RT UH K	1	0	0
+druckwelle	D RT UH / K V EH / L AX	2	0	0
+drueben	D RT UJ / B AX N	1	0	4
+drueber	D RT UJ / B ER	1	0	4
+du	D U	1	0	2
+duerfen	D UJ RT / F AX N	1	0	0
+duerfte	D UJ RT F / T AX	1	0	0
+dumm	D UH M	1	0	0
+durch	D UH / AX X	1	8	0
+dynamik	D UJ / N A / M I K	1	0	34
+dynamisch	D UJ / N AA / M IH SH	2	0	2
+eben	E / B AX N	1	0	1
+echo	EH / X O	1	2	4
+echt	EH X T	1	2	0
+echte	EH X / T AX	1	2	0
+ecke	EH / K AX	1	0	0
+effekte	EH / F EH K / T AX	2	0	0
+effektgeraet	EH / F EH K T / G AX / RT EH T	2	0	256
+egal	E / G AA L	2	0	5
+eh	E	1	0	1
+ehe	E / AX	1	0	1
+ehemann	E / E / M A N	1	0	3
+eher	E / ER	1	0	1
+ehre	E / RT AX	1	0	1
+ehren	E / RT AX N	1	0	1
+ehrlich	E RT / L IH X	1	16	1
+eier	A IH / ER	1	0	0
+eigene	A IH / G AX / N AX	1	0	0
+eigenen	A IH / G AX / N AX N	1	0	0
+eigenes	A IH / G AX / N AX S	1	0	0
+eigentlich	A IH / G AX N T / L IH X	1	256	0
+eine	A IH / N AX	1	0	0
+einem	A IH / N AX M	1	0	0
+einen	A IH / N AX N	1	0	0
+einer	A IH / N ER	1	0	0
+eines	A IH / N AX S	1	0	0
+einfach	A IH N / F A X	1	0	0
+eingeladen	A IH N / G AX / L AA / D AX N	1	0	64
+einige	A IH / N IH / G AX	1	0	0
+einigen	A IH / N IH / G AX N	1	0	0
+einiges	A IH / N IH / G AX S	1	0	0
+einmal	A IH N / M AA L	1	0	16
+einverstanden	A IH N / F EH RT / SH T A N / D AX N	1	0	0
+einzige	A IH N / TS I / G AX	1	0	16
+einzigen	A IH N / TS I / G AX N	1	0	16
+eis	A IH S	1	0	0
+elektroakustik	E / L EH K T / RT O / A / K UH / S T I K	2	0	4161
+elektroakustisch	E / L EH K T / RT O / A / K UH / S T IH SH	2	0	65
+elektrode	E / L EH K T / RT O / D AX	2	0	65
+elektromagnet	E / L EH K T / RT O / M A G / N AX T	2	0	65
+elektromagnetisch	E / L EH K T / RT O / M A G / N E / T IH SH	2	0	2113
+elektronen	E / L EH K T / RT O / N AX N	2	0	65
+elektronenstrahl	E / L EH K T / RT O / N EH N S T / RT AA L	2	0	8257
+elektronik	E / L EH K T / RT O / N I K	2	0	321
+elektronisch	E / L EH K T / RT O / N I SH	2	0	321
+elektronische	E / L EH K T / RT O / N I / SH AX	2	0	321
+elektronischer	E / L EH K T / RT O / N I / SH ER	2	0	321
+elektronisches	E / L EH K T / RT O / N I / SH AX S	2	0	321
+elektrostatisch	E / L EH K T / RT AO / S T AA / T IH SH	4	0	513
+eltern	EH L / T ER N	1	0	0
+ende	EH N / D AX	1	0	0
+endlich	EH N T / L IH X	1	32	0
+endstufe	EH N CH / T U / F AX	1	0	16
+energie	E / N EH RT / G I	3	0	33
+energiequelle	E / N EH RT / G I / K V EH / L AX	3	0	33
+engel	EH / NG AX L	1	0	0
+ensemble	AO N / S AO M / B AX L	2	0	0
+entdeckt	EH N T / D EH K T	2	0	0
+entfernt	EH N T / F EH RT N T	2	0	0
+entfuehrt	EH N T / F UJ RT T	2	0	16
+entkommen	EH N T / K AO / M AX N	2	0	0
+entlang	EH N T / L A NG	2	0	0
+entropie	EH N T / RT O / P I	3	0	80
+entscheiden	EH N / CH A IH / D AX N	2	0	0
+entscheidung	EH N / CH A IH / D UH NG	2	0	0
+entschieden	EH N / CH I / D AX N	2	0	8
+entschuldige	EH N / CH UH L / D IH / G AX	2	0	0
+entschuldigen	EH N / CH UH L / D IH / G AX N	2	0	0
+entschuldigt	EH N / CH UH L / D IH X T	2	128	0
+entschuldigung	EH N / CH UH L / D IH / G UH NG	2	0	0
+entweder	EH N T / V E / D ER	2	0	16
+er	EH RT	1	0	0
+erde	E RT / D AX	1	0	1
+erfahren	EH RT / F AA / RT AX N	2	0	8
+erfahrung	EH RT / F AA / RT UH NG	2	0	8
+erfolg	EH RT / F AO L K	2	0	0
+erhalten	EH RT / H A L / T AX N	2	0	0
+erinnere	EH / RT IH / N AX / RT AX	2	0	0
+erinnern	EH / RT IH / N ER N	2	0	0
+erinnerst	EH / RT IH / N ER S T	2	0	0
+erinnert	EH / RT IH / N ER T	2	0	0
+erkennen	EH RT / K EH / N AX N	2	0	0
+erklaeren	EH RT / K L EH / RT AX N	2	0	16
+erklaert	EH RT / K L EH RT T	2	0	0
+erlaubt	EH RT / L A UH P T	2	0	0
+erledigen	EH RT / L E / D IH / G AX N	2	0	8
+erledigt	EH RT / L E / D IH X T	2	64	8
+ermordet	EH RT / M AO RT / D AX T	2	0	0
+ernst	EH RT N S T	1	0	0
+ernsthaft	EH RT N / S T A F T	1	0	0
+erreichen	EH RT / RT A IH / X AX N	2	32	0
+erreicht	EH RT / RT A IH X T	2	32	0
+erschiessen	EH RT / SH I / S AX N	2	0	8
+erschossen	EH RT / SH AO / S AX N	2	0	0
+erst	E RT S T	1	0	1
+erste	E RT / S T AX	1	0	1
+ersten	E RT / S T AX N	1	0	1
+erster	E RT / S T ER	1	0	1
+erstes	E RT / S T AX S	1	0	1
+erwaehnt	EH RT / V EH N T	2	0	8
+erwarten	EH RT / V A RT / T AX N	2	0	0
+erwartet	EH RT / V A RT / T AX T	2	0	0
+erwischt	EH RT / V IH SH T	2	0	0
+erzaehl	EH RT / TS EH L	2	0	8
+erzaehlen	EH RT / TS EH / L AX N	2	0	8
+erzaehlt	EH RT / TS EH L T	2	0	8
+erzaehlte	EH RT / TS EH L / T AX	2	0	8
+es	EH S	1	0	0
+essen	EH / S AX N	1	0	0
+etwa	EH T / V AA	1	0	8
+etwas	EH T / V AA S	1	0	8
+euch	AO ER X	1	4	0
+euer	AO ER / ER	1	0	0
+eure	AO ER / RT AX	1	0	0
+eurem	AO ER / RT AX M	1	0	0
+euren	AO ER / RT AX N	1	0	0
+eurer	AO ER / RT ER	1	0	0
+ewig	E / V IH X	1	8	1
+faehrt	F EH RT T	1	0	2
+faellt	F EH L T	1	0	0
+faengt	F EH NG T	1	0	0
+fahr	F AA RT	1	0	2
+fahre	F AA / RT AX	1	0	2
+fahren	F AA / RT AX N	1	0	2
+fahrt	F AA RT T	1	0	2
+fair	F EH RT	1	0	2
+fall	F A L	1	0	0
+falle	F A / L AX	1	0	0
+fallen	F A / L AX N	1	0	0
+falls	F A L S	1	0	0
+falsch	F A L SH	1	0	0
+falsche	F A L / SH AX	1	0	0
+falschen	F A L / SH AX N	1	0	0
+familie	F A / M I / L IH / AX	2	0	8
+fand	F A N T	1	0	0
+fanden	F A N / D AX N	1	0	0
+fang	F A NG	1	0	0
+fangen	F A / NG AX N	1	0	0
+fantastisch	F A N / T A / S T IH SH	2	0	0
+farbe	F A RT / B AX	1	0	0
+fassen	F A / S AX N	1	0	0
+fast	F A S T	1	0	0
+fehler	F E / L ER	1	0	2
+fehlt	F E L T	1	0	2
+feiern	F A IH / ER N	1	0	0
+feind	F A IH N T	1	0	0
+fenster	F E N / S T ER	1	0	2
+fern	F EH RT N	1	0	0
+fernsehen	F EH RT N / Z E / AX N	1	0	32
+fertig	F EH RT / T IH X	1	32	0
+fest	F EH S T	1	0	0
+feuer	F AO ER / ER	1	0	0
+fiel	F I L	1	0	2
+film	F IH L M	1	0	0
+finde	F IH N / D AX	1	0	0
+finden	F IH N / D AX N	1	0	0
+findest	F IH N / D AX S T	1	0	0
+findet	F IH N / D AX T	1	0	0
+finger	F IH / NG ER	1	0	0
+firma	F IH RT / M AA	1	0	16
+fisch	F IH SH	1	0	0
+flasche	F L A / SH AX	1	0	0
+fleisch	F L A IH SH	1	0	0
+fliegen	F L I / G AX N	1	0	4
+flug	F L U K	1	0	4
+flugzeug	F L U G / TS AO ER K	1	0	4
+folge	F AO L / G AX	1	0	0
+folgen	F AO L / G AX N	1	0	0
+formant	F AO RT / M A N T	2	0	0
+formanten	F AO RT / M A N / T AX N	2	0	0
+formantenfilter	F AO RT / M A N / T EH N / F IH L / T ER	1	0	0
+formantfilter	F AO RT / M A N T / F IH L / T ER	1	0	0
+fort	F AO RT T	1	0	0
+foto	F O / T O	1	0	10
+fotos	F O / T O S	1	0	10
+fraeulein	F RT AO ER / L A IH N	1	0	0
+frag	F RT AA K	1	0	4
+frage	F RT AA / G AX	1	0	4
+fragen	F RT AA / G AX N	1	0	4
+fragt	F RT AA K T	1	0	4
+fragte	F RT AA K / T AX	1	0	4
+frank	F RT A NG K	1	0	0
+frau	F RT A UH	1	0	0
+frauen	F RT A UH / AX N	1	0	0
+frei	F RT A IH	1	0	0
+freiheit	F RT A IH / H A IH T	1	0	0
+frequenz	F RT E / K V EH N TS	2	0	4
+frequenzband	F RT E / K V EH N TS / B A N T	2	0	4
+frequenzen	F RT E / K V EH N / TS AX N	2	0	4
+frequenzgang	F RT E / K V EH N TS / G A NG	2	0	4
+frequenzmodulation	F RT E / K V EH N TS / M O / D U / L A / TS IH / O N	2	0	68100
+freude	F RT AO ER / D AX	1	0	0
+freue	F RT AO ER / AX	1	0	0
+freuen	F RT AO ER / AX N	1	0	0
+freund	F RT AO ER N T	1	0	0
+freunde	F RT AO ER N / D AX	1	0	0
+freunden	F RT AO ER N / D AX N	1	0	0
+freundin	F RT AO ER N / D IH N	1	0	0
+freut	F RT AO ER T	1	0	0
+frieden	F RT I / D AX N	1	0	4
+froh	F RT O	1	0	4
+frueh	F RT UJ	1	0	4
+frueher	F RT UJ / ER	1	0	4
+fruehstueck	F RT UJ / SH T UJ K	1	0	4
+fuehle	F UJ / L AX	1	0	2
+fuehlen	F UJ / L AX N	1	0	2
+fuehlst	F UJ L S T	1	0	2
+fuehlt	F UJ L T	1	0	2
+fuehren	F UJ / RT AX N	1	0	2
+fuehrt	F UJ RT T	1	0	2
+fuer	F UJ RT	1	0	2
+fuerchte	F UJ RT X / T AX	1	8	0
+fuers	F UJ RT S	1	0	2
+fuesse	F UJ / S AX	1	0	2
+funktionieren	F UH NG K / TS IH / O / N I / RT AX N	4	0	320
+funktioniert	F UH NG K / TS IH / O / N I RT T	4	0	320
+furchtbar	F UH / AX X T / B AA RT	1	8	64
+fuss	F U S	1	0	2
+gab	G AA P	1	0	2
+gaeste	G EH / S T AX	1	0	0
+gang	G A NG	1	0	0
+ganz	G A N TS	1	0	0
+ganze	G A N / TS AX	1	0	0
+ganzen	G A N / TS AX N	1	0	0
+ganzes	G A N / TS AX S	1	0	0
+gar	G AA RT	1	0	2
+garten	G A RT / T AX N	1	0	0
+geaendert	G AX / EH N / D ER T	2	0	0
+gearbeitet	G AX / A RT / B A IH / T AX T	2	0	0
+gebaeude	G AX / B AO ER / D AX	2	0	0
+gebaut	G AX / B A UH T	2	0	0
+gebe	G E / B AX	1	0	2
+geben	G E / B AX N	1	0	2
+gebeten	G AX / B E / T AX N	2	0	8
+geboren	G AX / B O / RT AX N	2	0	8
+gebracht	G AX B / RT A X T	2	0	0
+gebrochen	G AX B / RT AO / X AX N	2	0	0
+gebt	G E P T	1	0	2
+geburtstag	G AX / B UH / AX TS / T AA K	2	0	128
+gedacht	G AX / D A X T	2	0	0
+gedanken	G AX / D A NG / K AX N	2	0	0
+gefaehrlich	G AX / F EH RT / L IH X	2	128	8
+gefaellt	G AX / F EH L T	2	0	0
+gefaengnis	G AX / F EH NG / N IH S	2	0	0
+gefahr	G AX / F AA RT	2	0	8
+gefahren	G AX / F AA / RT AX N	2	0	8
+gefallen	G AX / F A / L AX N	2	0	0
+gefangen	G AX / F A / NG AX N	2	0	0
+gefragt	G AX / F RT AA K T	2	0	16
+gefuehl	G AX / F UJ L	2	0	8
+gefuehle	G AX / F UJ / L AX	2	0	8
+gefunden	G AX / F UH N / D AX N	2	0	0
+gegangen	G AX / G A / NG AX N	2	0	0
+gegeben	G AX / G E / B AX N	2	0	8
+gegen	G E / G AX N	1	0	2
+gegend	G E / G AX N T	1	0	2
+gegenueber	G E / G AX / N UJ / B ER	3	0	34
+gegessen	G AX / G EH / S AX N	2	0	0
+geh	G E	1	0	2
+gehabt	G AX / H AA P T	2	0	8
+gehaeuse	G AX / H AO ER / Z AX	2	0	0
+gehalten	G AX / H A L / T AX N	2	0	0
+gehe	G E / AX	1	0	2
+geheimnis	G AX / H A IH M / N IH S	2	0	0
+gehen	G E / AX N	1	0	2
+gehirn	G AX / H IH RT N	2	0	0
+gehoeren	G AX / H ER / RT AX N	2	0	8
+gehoert	G AX / H ER RT T	2	0	0
+geholfen	G AX / H AO L / F AX N	2	0	0
+gehst	G E S T	1	0	2
+geht	G E T	1	0	2
+geist	G A IH S T	1	0	0
+gekauft	G AX / K A UH F T	2	0	0
+gekommen	G AX / K AO / M AX N	2	0	0
+gelassen	G AX / L A / S AX N	2	0	0
+gelaufen	G AX / L A UH / F AX N	2	0	0
+geld	G EH L T	1	0	0
+gelegenheit	G AX / L E / G AX N / H A IH T	2	0	8
+gelernt	G AX / L EH RT N T	2	0	0
+gelesen	G AX / L E / Z AX N	2	0	8
+geliebt	G AX / L I P T	2	0	8
+gelogen	G AX / L O / G AX N	2	0	8
+gemacht	G AX / M A X T	2	0	0
+gemeinsam	G AX / M A IH N / Z AA M	2	0	128
+gemeint	G AX / M A IH N T	2	0	0
+genannt	G AX / N A N T	2	0	0
+genau	G AX / N A UH	2	0	0
+genauso	G AX / N A UH / Z O	2	0	64
+general	G E / N EH / RT A L	3	0	2
+generator	G EH / N E / RT AA / T O RT	3	0	136
+genommen	G AX / N AO / M AX N	2	0	0
+genug	G AX / N U K	2	0	8
+geplant	G AX / P L A N T	2	0	0
+gerade	G AX / RT AA / D AX	2	0	8
+geraeusch	G AX / RT AO ER SH	2	0	0
+geraeusche	G AX / RT AO ER / SH AX	2	0	0
+geraeuschpegel	G AX / RT AO ER / SH P E / G AX L	2	0	128
+geredet	G AX / RT E / D AX T	2	0	8
+gerettet	G AX / RT EH / T AX T	2	0	0
+gericht	G AX / RT IH X T	2	16	0
+gern	G EH RT N	1	0	0
+gerne	G EH RT / N AX	1	0	0
+gesagt	G AX / Z AA K T	2	0	8
+gesang	G AX / Z A NG	2	0	0
+gesangsform	G AX / Z A NG S / F AO RT M	2	0	0
+gesangsstimme	G AX / Z A NG S / SH T IH / M AX	2	0	0
+geschaeft	G AX / SH EH F T	2	0	0
+geschaefte	G AX / SH EH F / T AX	2	0	0
+geschafft	G AX / SH A F T	2	0	0
+geschah	G AX / SH AA	2	0	8
+geschehen	G AX / SH E / AX N	2	0	8
+geschenk	G AX / SH EH NG K	2	0	0
+geschichte	G AX / SH IH X / T AX	2	16	0
+geschichten	G AX / SH IH X / T AX N	2	16	0
+geschickt	G AX / SH IH K T	2	0	0
+geschieht	G AX / SH I T	2	0	8
+geschlafen	G AX / SH L AA / F AX N	2	0	16
+geschlagen	G AX / SH L AA / G AX N	2	0	16
+geschlossen	G AX / SH L AO / S AX N	2	0	0
+geschossen	G AX / SH AO / S AX N	2	0	0
+geschrieben	G AX / SH RT I / B AX N	2	0	16
+gesehen	G AX / Z E / AX N	2	0	8
+gesellschaft	G AX / Z EH L / SH A F T	2	0	0
+gesetz	G AX / Z EH TS	2	0	0
+gesicht	G AX / Z IH X T	2	16	0
+gespielt	G AX / SH P I L T	2	0	16
+gespraech	G AX SH P / RT EH X	2	64	0
+gesprochen	G AX SH P / RT AO / X AX N	2	0	0
+gestellt	G AX / SH T EH L T	2	0	0
+gestern	G EH / S T ER N	1	0	0
+gestohlen	G AX / SH T O / L AX N	2	0	16
+gestorben	G AX / SH T AO RT / B AX N	2	0	0
+gesucht	G AX / Z U X T	2	0	8
+gesund	G AX / Z UH N T	2	0	0
+getan	G AX / T AA N	2	0	8
+getoetet	G AX / T ER / T AX T	2	0	8
+getroffen	G AX T / RT AO / F AX N	2	0	0
+getrunken	G AX T / RT UH NG / K AX N	2	0	0
+gewalt	G AX / V A L T	2	0	0
+gewartet	G AX / V A RT / T AX T	2	0	0
+gewesen	G AX / V E / Z AX N	2	0	8
+gewinnen	G AX / V IH / N AX N	2	0	0
+gewissen	G AX / V IH / S AX N	2	0	0
+gewonnen	G AX / V AO / N AX N	2	0	0
+geworden	G AX / V AO RT / D AX N	2	0	0
+gewusst	G AX / V UH S T	2	0	0
+gezeigt	G AX / TS A IH K T	2	0	0
+gib	G I P	1	0	2
+gibst	G I P S T	1	0	2
+gibt	G I P T	1	0	2
+gilt	G IH L T	1	0	0
+ging	G IH NG	1	0	0
+gingen	G IH / NG AX N	1	0	0
+gitarre	G I / T A / RT AX	1	0	2
+gitarren	G I / T A / RT AX N	1	0	2
+gitarreverstaerker	G I / T A / RT E / V EH RT / S T EH RT / K ER	1	0	34
+glas	G L AA S	1	0	4
+glaub	G L A UH P	1	0	0
+glaube	G L A UH / B AX	1	0	0
+glauben	G L A UH / B AX N	1	0	0
+glaubst	G L A UH P S T	1	0	0
+glaubt	G L A UH P T	1	0	0
+gleich	G L A IH X	1	16	0
+gleiche	G L A IH / X AX	1	16	0
+gleichen	G L A IH / X AX N	1	16	0
+glissando	G L IH / S A N / D O	2	0	128
+glueck	G L UJ K	1	0	0
+gluecklich	G L UJ / K L IH X	1	64	0
+glueckwunsch	G L UJ / K V UH N SH	1	0	0
+gold	G AO L T	1	0	0
+gott	G AO T	1	0	0
+gottes	G AO / T AX S	1	0	0
+grad	G RT AA T	1	0	4
+groesser	G RT ER / S ER	1	0	4
+groesste	G RT ER / S T AX	1	0	0
+gross	G RT O S	1	0	4
+grossartig	G RT O / S A RT / T IH X	1	256	4
+grosse	G RT O / S AX	1	0	4
+grossen	G RT O / S AX N	1	0	4
+grosser	G RT O / S ER	1	0	4
+grosses	G RT O / S AX S	1	0	4
+grossvater	G RT AO S / F AA / T ER	1	0	32
+grund	G RT UH N T	1	0	0
+grundfrequenz	G RT UH N T / F RT E / K V EH N TS	3	0	128
+grundton	G RT UH N / T O N	1	0	32
+gruppe	G RT UH / P AX	1	0	0
+guck	G UH K	1	0	0
+guete	G UJ / T AX	1	0	2
+gut	G U T	1	0	2
+gute	G U / T AX	1	0	2
+guter	G U / T ER	1	0	2
+gutes	G U / T AX S	1	0	2
+ha	H AA	1	0	2
+haar	H AA RT	1	0	2
+haare	H AA / RT AX	1	0	2
+hab	H AA P	1	0	2
+habe	H AA / B AX	1	0	2
+haben	H AA / B AX N	1	0	2
+habt	H AA P T	1	0	2
+haelfte	H EH L F / T AX	1	0	0
+haelt	H EH L T	1	0	0
+haeltst	H EH L TS T	1	0	0
+haende	H EH N / D AX	1	0	0
+haenden	H EH N / D AX N	1	0	0
+haengen	H EH / NG AX N	1	0	0
+haengt	H EH NG T	1	0	0
+haette	H EH / T AX	1	0	0
+haetten	H EH / T AX N	1	0	0
+haettest	H EH / T EH S T	1	0	0
+halb	H A L P	1	0	0
+halbe	H A L / B AX	1	0	0
+halbtoene	H A L P / T ER / N AX	1	0	32
+halbton	H A L P / T O N	1	0	32
+hall	H A L	1	0	0
+hallraum	H A L / RT A UH M	1	0	0
+hals	H AA L S	1	0	2
+halt	H A L T	1	0	0
+halte	H A L / T AX	1	0	0
+halten	H A L / T AX N	1	0	0
+haltet	H A L / T AX T	1	0	0
+hand	H A N T	1	0	0
+handy	H EH N / D I	1	0	16
+harmonie	H A RT / M O / N I	3	0	80
+harmonien	H A RT / M O / N IH / AX N	1	0	16
+harmonisch	H A RT / M O / N IH SH	2	0	16
+harmonisierung	H A RT / M O / N I / Z I / RT UH NG	4	0	336
+hart	H A RT T	1	0	0
+hasse	H A / S AX	1	0	0
+hasst	H A S T	1	0	0
+hast	H A S T	1	0	0
+hat	H A T	1	0	0
+hatte	H A / T AX	1	0	0
+hatten	H A / T AX N	1	0	0
+hattest	H A / T AX S T	1	0	0
+hau	H A UH	1	0	0
+haufen	H A UH / F AX N	1	0	0
+haus	H A UH S	1	0	0
+hause	H A UH / Z AX	1	0	0
+haut	H A UH T	1	0	0
+he	H E	1	0	2
+heilige	H A IH / L IH / G AX	1	0	0
+heim	H A IH M	1	0	0
+heiraten	H A IH / RT AA / T AX N	2	0	16
+heiss	H A IH S	1	0	0
+heisse	H A IH / S AX	1	0	0
+heissen	H A IH / S AX N	1	0	0
+heisst	H A IH S T	1	0	0
+held	H EH L T	1	0	0
+helfe	H EH L / F AX	1	0	0
+helfen	H EH L / F AX N	1	0	0
+her	H E RT	1	0	2
+heraus	H EH / RT A UH S	2	0	0
+herausfinden	H EH / RT A UH S / F IH N / D AX N	2	0	0
+herein	H EH / RT A IH N	2	0	0
+herr	H EH RT	1	0	0
+herren	H EH / RT AX N	1	0	0
+herrn	H EH RT N	1	0	0
+herum	H EH / RT UH M	2	0	0
+herz	H EH RT TS	1	0	0
+herzen	H EH RT / TS AX N	1	0	0
+hielt	H I L T	1	0	2
+hier	H I RT	1	0	2
+hierher	H I RT / H ER	1	0	2
+hiess	H I S	1	0	2
+hilf	H IH L F	1	0	0
+hilfe	H IH L / F AX	1	0	0
+hilft	H IH L F T	1	0	0
+himmel	H IH / M AX L	1	0	0
+hin	H IH N	1	0	0
+hinaus	H IH / N A UH S	2	0	0
+hinten	H IH N / T AX N	1	0	0
+hinter	H IH N / T ER	1	0	0
+hinterlassen	H IH N / T ER / L A / S AX N	3	0	0
+hintern	H IH N / T ER N	1	0	0
+hoch	H O X	1	0	2
+hochzeit	H O X / TS A IH T	1	0	2
+hoelle	H ER / L AX	1	0	0
+hoer	H ER RT	1	0	2
+hoere	H ER / RT AX	1	0	2
+hoeren	H ER / RT AX N	1	0	2
+hoerst	H ER RT S T	1	0	2
+hoert	H ER RT T	1	0	0
+hoerte	H ER RT / T AX	1	0	0
+hoffe	H AO / F AX	1	0	0
+hoffen	H AO / F AX N	1	0	0
+hoffentlich	H AO / F AX N T / L IH X	1	256	0
+hoffnung	H AO F / N UH NG	1	0	0
+hol	H O L	1	0	2
+hole	H O / L AX	1	0	2
+holen	H O / L AX N	1	0	2
+holt	H AO L T	1	0	0
+hose	H O / Z AX	1	0	2
+hotel	H O / T AX L	1	0	2
+huebsch	H UJ P SH	1	0	0
+huellkurve	H UJ L / K UH / AX / V AX	1	0	0
+hund	H UH N T	1	0	0
+hunde	H UH N / D AX	1	0	0
+hunger	H UH / NG ER	1	0	0
+hut	H U T	1	0	2
+ich	IH X	1	2	0
+idee	I / D E	2	0	5
+idiot	I / D IH / O T	1	0	9
+idioten	I / D IH / O / T AX N	1	0	9
+ihm	I M	1	0	1
+ihn	I N	1	0	1
+ihnen	I / N AX N	1	0	1
+ihr	I RT	1	0	1
+ihre	I / RT AX	1	0	1
+ihrem	I / RT AX M	1	0	1
+ihren	I / RT AX N	1	0	1
+ihrer	I / RT ER	1	0	1
+ihres	I / RT AX S	1	0	1
+im	IH M	1	0	0
+immer	IH / M ER	1	0	0
+impedanz	IH M / P E / D A N TS	1	0	8
+impuls	IH M / P U L S	1	0	8
+impulssignal	IH M / P UH L / S IH G / N AA L	1	0	512
+in	IH N	1	0	0
+indem	IH N / D E M	2	0	8
+informationen	IH N / F AO RT / M A / TS IH / O / N AX N	5	0	512
+ins	IH N S	1	0	0
+insel	IH N / Z AX L	1	0	0
+instrument	IH N S T / RT U / M EH N T	3	0	32
+instrumente	IH N S T / RT U / M EH N / T AX	3	0	32
+interessant	IH N / T AX / RT EH / S A N T	4	0	0
+interesse	IH N / T AX / RT EH / S AX	3	0	0
+interessiert	IH N / T AX / RT EH / S I RT T	4	0	128
+intonation	IH N / T O / N A / TS IH / O N	5	0	264
+irgendetwas	IH RT / G AX N / D EH T / V AA S	1	0	512
+irgendjemand	IH RT / G AX N D / Y E / M A N T	1	0	128
+irgendwann	IH RT / G AX N D / V A N	1	0	0
+irgendwas	IH RT / G AX N D / V AA S	1	0	128
+irgendwelche	IH RT / G AX N D / V EH L / X AX	1	512	0
+irgendwie	IH RT / G AX N D / V I	3	0	128
+irgendwo	IH RT / G EH N D / V O	2	0	128
+irre	IH / RT AX	1	0	0
+isst	IH S T	1	0	0
+ist	IH S T	1	0	0
+ja	Y AA	1	0	2
+jagen	Y AA / G AX N	1	0	2
+jahr	Y AA RT	1	0	2
+jahre	Y AA / RT AX	1	0	2
+jahren	Y AA / RT AX N	1	0	2
+jawohl	Y AA / V O L	1	0	8
+je	Y E	1	0	2
+jede	Y E / D AX	1	0	2
+jedem	Y E / D AX M	1	0	2
+jeden	Y E / D AX N	1	0	2
+jedenfalls	Y E / D AX N / F A L S	1	0	2
+jeder	Y E / D ER	1	0	2
+jedes	Y E / D AX S	1	0	2
+jemals	Y E / M AA L S	1	0	10
+jemand	Y E / M A N T	1	0	2
+jemandem	Y E / M A N / D AX M	1	0	2
+jemanden	Y E / M A N / D AX N	1	0	2
+jetzt	Y EH TS T	1	0	0
+johnny	Y O / N I	1	0	10
+jung	Y UH NG	1	0	0
+junge	Y UH / NG AX	1	0	0
+jungen	Y UH / NG AX N	1	0	0
+junger	Y UH / NG ER	1	0	0
+jungs	Y UH NG S	1	0	0
+kabel	K AA / B AX L	1	0	0
+kaempfen	K EH M P / F AX N	1	0	0
+kaffee	K A / F E	1	0	8
+kalt	K A L T	1	0	0
+kam	K AA M	1	0	2
+kamen	K AA / M AX N	1	0	2
+kamera	K AA / M E / RT AA	1	0	40
+kampf	K A M P F	1	0	0
+kann	K A N	1	0	0
+kannst	K A N S T	1	0	0
+kannte	K A N / T AX	1	0	0
+kapazitaet	K AA / P AA / TS I / T EH T	4	0	168
+kapiert	K A / P I RT T	2	0	8
+kaputt	K AA / P UH T	1	0	0
+karte	K A RT / T AX	1	0	0
+karten	K A RT / T AX N	1	0	0
+katze	K A / TS AX	1	0	0
+kaufen	K A UH / F AX N	1	0	0
+kaum	K A UH M	1	0	0
+kein	K A IH N	1	0	0
+keine	K A IH / N AX	1	0	0
+keinem	K A IH / N AX M	1	0	0
+keinen	K A IH / N AX N	1	0	0
+keiner	K A IH / N ER	1	0	0
+keller	K EH / L ER	1	0	0
+kenne	K EH / N AX	1	0	0
+kennen	K EH / N AX N	1	0	0
+kennst	K EH N S T	1	0	0
+kennt	K EH N T	1	0	0
+kerl	K EH RT L	1	0	0
+kind	K IH N T	1	0	0
+kinder	K IH N / D ER	1	0	0
+kindern	K IH N / D ER N	1	0	0
+kirche	K IH RT / X AX	1	8	0
+klaenge	K L EH / NG AX	1	0	0
+klang	K L A NG	1	0	0
+klangfarbe	K L A NG / F A RT / B AX	1	0	0
+klangfarben	K L A NG / F A RT / B AX N	1	0	0
+klangquelle	K L A NG / K V EH / L AX	2	0	0
+klangregelung	K L A NG G / RT E / G EH / L UH NG	1	0	64
+klappe	K L A / P AX	1	0	0
+klar	K L AA RT	1	0	4
+klasse	K L A / S AX	1	0	0
+klaviatur	K L AA / V I / AA / T U RT	1	0	144
+klavier	K L A / V I RT	2	0	16
+kleid	K L A IH T	1	0	0
+klein	K L A IH N	1	0	0
+kleine	K L A IH / N AX	1	0	0
+kleinen	K L A IH / N AX N	1	0	0
+kleiner	K L A IH / N ER	1	0	0
+kleines	K L A IH / N AX S	1	0	0
+klingelt	K L IH / NG AX L T	1	0	0
+klingt	K L IH NG T	1	0	0
+knast	K N A S T	1	0	0
+koenig	K ER / N IH X	1	16	2
+koenigin	K ER / N IH / G IH N	1	0	2
+koennen	K ER / N AX N	1	0	0
+koennt	K ER N T	1	0	0
+koennte	K ER N / T AX	1	0	0
+koennten	K ER N / T AX N	1	0	0
+koenntest	K ER N / T AX S T	1	0	0
+koerper	K ER RT / P ER	1	0	0
+koffer	K AO / F ER	1	0	0
+komisch	K O / M IH SH	1	0	2
+komm	K AO M	1	0	0
+komme	K AO / M AX	1	0	0
+kommen	K AO / M AX N	1	0	0
+kommst	K AO M S T	1	0	0
+kommt	K AO M T	1	0	0
+kompression	K AO M P / RT EH S / Y O N	3	0	256
+kompressor	K AO M P / RT EH / S O RT	2	0	128
+konnte	K AO N / T AX	1	0	0
+konnten	K AO N / T AX N	1	0	0
+konntest	K AO N / T EH S T	2	0	0
+kontakt	K AO N / T A K T	2	0	0
+kontrabass	K AO N T / RT AA / B A S	2	0	0
+kontrolle	K AO N T / RT AO / L AX	2	0	0
+konzert	K AO N / TS ER T	1	0	0
+konzerte	K AO N / TS ER / T AX	3	0	0
+kopf	K AO P F	1	0	0
+kopfhoerer	K AO P F / H ER / RT ER	1	0	32
+kopfhoererverstaerker	K AO P F / H ER / RT EH RT / F ER / SH T EH RT / K ER	1	0	32
+kosten	K AO / S T AX N	1	0	0
+kostet	K AO / S T AX T	1	0	0
+kraft	K RT A F T	1	0	0
+krank	K RT A NG K	1	0	0
+krankenhaus	K RT A N / K AX N / H A UH S	1	0	0
+krieg	K RT I K	1	0	4
+kriege	K RT I / G AX	1	0	4
+kriegen	K RT I / G AX N	1	0	4
+kriegst	K RT I K S T	1	0	4
+kriegt	K RT I K T	1	0	4
+kuchen	K UH / X AX N	1	0	0
+kueche	K UJ / X AX	1	4	0
+kuemmere	K UJ / M AX / RT AX	1	0	0
+kuemmern	K UJ / M ER N	1	0	0
+kuemmert	K UJ / M ER T	1	0	0
+kuessen	K UJ / S AX N	1	0	0
+kugel	K U / G AX L	1	0	2
+kumpel	K UH M / P AX L	1	0	0
+kunden	K UH N / D AX N	1	0	0
+kurs	K U RT S	1	0	2
+kurz	K UH / AX TS	1	0	0
+la	L AA	1	0	2
+labor	L AA / B O RT	1	0	8
+lachen	L A / X AX N	1	0	0
+lacht	L A X T	1	0	0
+laden	L AA / D AX N	1	0	2
+laecheln	L EH / X AX L N	1	4	0
+laecherlich	L EH / X ER / L IH X	1	68	0
+laenger	L EH / NG ER	1	0	0
+laengst	L EH NG S T	1	0	0
+laesst	L EH S T	1	0	0
+laeuft	L AO ER F T	1	0	0
+lag	L AA K	1	0	2
+lage	L AA / G AX	1	0	2
+lager	L AA / G ER	1	0	2
+land	L A N T	1	0	0
+lang	L A NG	1	0	0
+lange	L A / NG AX	1	0	0
+langsam	L A NG / Z AA M	1	0	16
+langweilig	L A NG / V A IH / L IH X	1	256	0
+lass	L A S	1	0	0
+lasse	L A / S AX	1	0	0
+lassen	L A / S AX N	1	0	0
+lasst	L A S T	1	0	0
+lauf	L A UH F	1	0	0
+laufen	L A UH / F AX N	1	0	0
+laut	L A UH T	1	0	0
+lautet	L A UH / T AX T	1	0	0
+lautsprecher	L A UH CH P / RT EH / X ER	1	128	0
+lautstaerke	L A UH CH / T EH RT / K AX	1	0	0
+lautstaerken	L A UH CH / T EH RT / K AX N	1	0	0
+lebe	L E / B AX	1	0	2
+leben	L E / B AX N	1	0	2
+lebens	L E / B AX N S	1	0	2
+lebt	L E P T	1	0	2
+leer	L E RT	1	0	2
+leg	L E K	1	0	2
+legato	L E / G AA / T O	2	0	42
+legen	L E / G AX N	1	0	2
+legt	L E K T	1	0	2
+lehrer	L E / RT ER	1	0	2
+leiche	L A IH / X AX	1	8	0
+leicht	L A IH X T	1	8	0
+leid	L A IH T	1	0	0
+leiden	L A IH / D AX N	1	0	0
+leider	L A IH / D ER	1	0	0
+leise	L A IH / Z AX	1	0	0
+leisten	L A IH / S T AX N	1	0	0
+lernen	L EH RT / N AX N	1	0	0
+lesen	L E / Z AX N	1	0	2
+letzte	L EH TS / T AX	1	0	0
+letzten	L EH TS / T AX N	1	0	0
+letzter	L EH TS / T ER	1	0	0
+letztes	L EH TS / T AX S	1	0	0
+leute	L AO ER / T AX	1	0	0
+leuten	L AO ER / T AX N	1	0	0
+licht	L IH X T	1	4	0
+lieb	L I P	1	0	2
+liebe	L I / B AX	1	0	2
+lieben	L I / B AX N	1	0	2
+lieber	L I / B ER	1	0	2
+liebes	L I / B AX S	1	0	2
+liebling	L I / B L IH NG	1	0	2
+liebst	L I P S T	1	0	2
+liebt	L I P T	1	0	2
+lied	L I T	1	0	2
+liedtext	L I / T EH K S T	1	0	2
+lief	L I F	1	0	2
+liegen	L I / G AX N	1	0	2
+liegt	L I K T	1	0	2
+liess	L I S	1	0	2
+links	L IH NG K S	1	0	0
+liste	L IH / S T AX	1	0	0
+live	L I / V AX	1	0	2
+loch	L AO X	1	0	0
+loesung	L ER / Z UH NG	1	0	2
+loop	L O P	1	0	2
+looping	L O / P IH NG	1	0	2
+lord	L AO RT T	1	0	0
+los	L O S	1	0	2
+luege	L UJ / G AX	1	0	2
+luegen	L UJ / G AX N	1	0	2
+luft	L UH F T	1	0	0
+lust	L UH S T	1	0	0
+lustig	L UH / S T IH X	1	32	0
+mach	M A X	1	0	0
+mache	M A / X AX	1	0	0
+machen	M A / X AX N	1	0	0
+machst	M A X S T	1	0	0
+macht	M A X T	1	0	0
+machte	M A X / T AX	1	0	0
+maedchen	M EH D / X AX N	1	8	2
+maedels	M EH / D AX L S	1	0	2
+maenner	M EH / N ER	1	0	0
+maennern	M EH / N ER N	1	0	0
+mag	M AA K	1	0	2
+magst	M AA K S T	1	0	2
+majestaet	M AA / Y EH / SH T EH T	3	0	64
+major	M AA / Y O RT	1	0	8
+mal	M AA L	1	0	2
+mama	M AA / M AA	1	0	8
+man	M A N	1	0	0
+manche	M A N / X AX	1	8	0
+manchmal	M A N X / M AA L	1	8	32
+mann	M A N	1	0	0
+mannes	M A / N AX S	1	0	0
+mark	M A RT K	1	0	0
+maschine	M A / SH IH / N AX	1	0	0
+maul	M A UH L	1	0	0
+max	M AA K S	1	0	2
+meer	M E RT	1	0	2
+mehr	M E RT	1	0	2
+mein	M A IH N	1	0	0
+meinem	M A IH / N AX M	1	0	0
+meinen	M A IH / N AX N	1	0	0
+meiner	M A IH / N ER	1	0	0
+meines	M A IH / N AX S	1	0	0
+meinst	M A IH N S T	1	0	0
+meint	M A IH N T	1	0	0
+meinte	M A IH N / T AX	1	0	0
+meinung	M A IH / N UH NG	1	0	0
+meisten	M A IH / S T AX N	1	0	0
+meister	M A IH / S T ER	1	0	0
+melden	M EH L / D AX N	1	0	0
+melodie	M E / L O / D I	3	0	42
+melodien	M E / L O / D IH / AX N	2	0	10
+melodisch	M E / L O / D IH SH	2	0	10
+menge	M EH / NG AX	1	0	0
+mensch	M EH N SH	1	0	0
+menschen	M EH N / SH AX N	1	0	0
+messer	M EH / S ER	1	0	0
+meter	M E / T ER	1	0	2
+metronom	M E T / RT O / N O M	3	0	82
+mich	M IH X	1	4	0
+mikrofon	M I K / RT O / F O N	3	0	82
+mikrofone	M I K / RT O / F O / N AX	3	0	82
+mikrofonierung	M I K / RT O / F O / N I / RT UH NG	4	0	338
+milliarde	M IH / L I / A RT / D AX	1	0	8
+milliarden	M IH / L I / A RT / D AX N	1	0	8
+million	M IH L / Y O N	2	0	16
+millionen	M IH L / Y O / N AX N	2	0	16
+mindestens	M IH N / D AX / S T AX N S	1	0	0
+minute	M I / N U / T AX	2	0	10
+minuten	M I / N U / T AX N	2	0	10
+mir	M I RT	1	0	2
+mischen	M IH / SH AX N	1	0	0
+mischpult	M IH / SH P UH L T	1	0	0
+mischung	M IH / SH UH NG	1	0	0
+mission	M IH S / Y O N	2	0	16
+mist	M IH S T	1	0	0
+mistkerl	M IH S T / K ER L	1	0	0
+mit	M IH T	1	0	0
+miteinander	M IH / T A IH / N A N / D ER	1	0	0
+mitgebracht	M IH T / G AX B / RT A X T	1	0	0
+mitkommen	M IH T / K AO / M AX N	1	0	0
+mitnehmen	M IH T / N E / M AX N	1	0	16
+mitten	M IH / T AX N	1	0	0
+modul	M O / D U L	1	0	10
+modular	M O / D U / L AA RT	3	0	42
+modulare	M O / D U / L AA / RT AX	3	0	42
+modulation	M O / D U / L A / TS IH / O N	5	0	266
+modulator	M O / D U / L AA / T O RT	3	0	138
+moechte	M ER X / T AX	1	4	0
+moechten	M ER X / T AX N	1	4	0
+moechtest	M ER X / T AX S T	1	4	0
+moegen	M ER / G AX N	1	0	2
+moeglich	M ER / K L IH X	1	32	2
+moeglichkeit	M ER / K L IH X / K A IH T	1	32	2
+moerder	M ER RT / D ER	1	0	0
+mom	M O M	1	0	2
+moment	M O / M EH N T	2	0	2
+monat	M O / N AA T	2	0	10
+monate	M O / N AA / T AX	2	0	10
+monaten	M O / N AA / T AX N	2	0	10
+monitor	M O / N I / T O RT	2	0	42
+monitore	M O / N I / T O / RT AX	2	0	42
+monster	M O N / S T ER	1	0	2
+mord	M AO RT T	1	0	0
+morgen	M AO RT / G AX N	1	0	0
+morgens	M AO RT / G AX N S	1	0	0
+muede	M UJ / D AX	1	0	2
+muessen	M UJ / S AX N	1	0	0
+muesst	M UJ S T	1	0	0
+muesste	M UJ / S T AX	1	0	0
+mund	M UH N T	1	0	0
+musikalisch	M U / Z I / K AA / L IH SH	3	0	10
+musikanten	M U / Z I / K A N / T AX N	3	0	10
+musikmaschine	M U / Z I K / M A / SH IH / N AX	2	0	10
+musikstueck	M U / Z I K / SH T UJ K	2	0	10
+musikstuecke	M U / Z I K / SH T UJ / K AX	2	0	10
+musiktheorie	M U / Z I K / T E / O / RT I	5	0	714
+muss	M UH S	1	0	0
+musst	M UH S T	1	0	0
+musste	M UH / S T AX	1	0	0
+mussten	M UH / S T AX N	1	0	0
+mut	M U T	1	0	2
+mutter	M UH / T ER	1	0	0
+na	N AA	1	0	2
+nach	N AA X	1	0	2
+nachdem	N A X / D E M	2	0	16
+nachdenken	N A X / D EH NG / K AX N	1	0	0
+nachgedacht	N A X / G E / D A X T	1	0	16
+nachhall	N A X / H A L	1	0	0
+nachher	N A X / H ER	1	0	0
+nachmittag	N A X / M IH / T AA K	1	0	64
+nachricht	N A X / RT IH X T	1	32	0
+nachrichten	N A X / RT IH X / T AX N	1	32	0
+nachts	N A X TS	1	0	0
+naechste	N EH X / S T AX	1	4	0
+naechsten	N EH X / S T AX N	1	4	0
+naechstes	N EH X / S T AX S	1	4	0
+naehe	N EH / AX	1	0	2
+naeher	N EH / ER	1	0	2
+naemlich	N EH M / L IH X	1	32	2
+nah	N AA	1	0	2
+nahe	N AA / AX	1	0	2
+nahm	N AA M	1	0	2
+naja	N AA / Y AA	1	0	8
+name	N AA / M AX	1	0	2
+namen	N AA / M AX N	1	0	2
+namens	N AA / M AX N S	1	0	0
+nase	N AA / Z AX	1	0	2
+natuerlich	N AA / T UJ RT / L IH X	2	128	10
+natur	N AA / T U RT	1	0	8
+neben	N E / B AX N	1	0	2
+nebengeraeusch	N E / B AX N / G AX / RT AO ER SH	1	0	2
+nee	N E	1	0	2
+nehme	N E / M AX	1	0	2
+nehmen	N E / M AX N	1	0	2
+nehmt	N E M T	1	0	2
+nein	N A IH N	1	0	0
+nennen	N EH / N AX N	1	0	0
+nennt	N EH N T	1	0	0
+nervoes	N EH RT / V ER S	1	0	16
+nett	N EH T	1	0	0
+netter	N EH / T ER	1	0	0
+neu	N AO ER	1	0	0
+neue	N AO ER / AX	1	0	0
+neuen	N AO ER / AX N	1	0	0
+neuer	N AO ER / ER	1	0	0
+neues	N AO ER / AX S	1	0	0
+neuigkeiten	N AO ER / IH X / K A IH / T AX N	1	16	0
+nichts	N IH X TS	1	4	0
+nick	N IH K	1	0	0
+nie	N I	1	0	2
+niemals	N I / M AA L S	1	0	10
+niemand	N I / M A N T	1	0	2
+niemandem	N I / M A N / D AX M	1	0	2
+niemanden	N I / M A N / D AX N	1	0	2
+nimm	N IH M	1	0	0
+nimmst	N IH M S T	1	0	0
+nimmt	N IH M T	1	0	0
+noch	N AO X	1	0	0
+nochmal	N AO X / M AA L	1	0	16
+noetig	N ER / T IH X	1	16	2
+noise	N O / IH / S AX	1	0	2
+normal	N AO RT / M AA L	1	0	16
+normalerweise	N AO RT / M A / L ER / V A IH / Z AX	1	0	0
+nummer	N UH / M ER	1	0	0
+nun	N U N	1	0	2
+nur	N U RT	1	0	2
+nutzen	N UH / TS AX N	1	0	0
+ob	AO P	1	0	0
+oben	O / B AX N	1	0	1
+obertoene	O / B ER / T ER / N AX	3	0	17
+oberton	O / B ER / T O N	3	0	17
+obwohl	AO P / V O L	2	0	8
+oder	O / D ER	1	0	1
+oeffnen	ER F / N AX N	1	0	0
+offen	AO / F AX N	1	0	0
+offenbar	AO / F AX N / B AA RT	1	0	32
+offensichtlich	AO / F EH N / Z IH X T / L IH X	1	1088	0
+oft	AO F T	1	0	0
+oh	O	1	0	1
+ohne	O / N AX	1	0	1
+ohren	O / RT AX N	1	0	1
+oktave	AO K / T AA / V AX	1	0	8
+oktaven	AO K / T AA / V AX N	1	0	8
+oma	O / M AA	1	0	5
+onkel	AO N / K AX L	1	0	0
+operation	O / P E / RT A / TS IH / O N	5	0	133
+opfer	AO P / F ER	1	0	0
+ordnung	AO RT D / N UH NG	1	0	0
+organ	AO RT / G AA N	2	0	8
+orgel	AO RT / G AX L	1	0	0
+ort	AO RT T	1	0	0
+oszillator	AO S / TS IH / L AA / T O RT	3	0	128
+oszillatoren	AO S / TS IH / L A / T O / RT AX N	4	0	128
+paar	P AA RT	1	0	2
+pad	P AA T	1	0	2
+papa	P AA / P AA	1	0	8
+parameter	P A / RT A / M E / T ER	3	0	32
+park	P A RT K	1	0	0
+partitur	P A RT / T I / T U RT	1	0	80
+partner	P A RT T / N ER	1	0	0
+pass	P A S	1	0	0
+passen	P A / S AX N	1	0	0
+passieren	P A / S I / RT AX N	2	0	8
+passiert	P A / S I RT T	2	0	8
+passt	P A S T	1	0	0
+patienten	P AA / TS IH / EH N / T AX N	3	0	0
+pause	P A UH / Z AX	1	0	0
+pausen	P A UH / Z AX N	1	0	0
+pegel	P E / G AX L	1	0	2
+perfekt	P EH RT / F EH K T	2	0	0
+persoenlich	P EH RT / Z ER N / L IH X	1	256	16
+person	P EH RT / Z O N	2	0	16
+peter	P E / T ER	1	0	2
+pferd	P F E RT T	1	0	4
+phasenlage	F AA / Z AX N / L AA / G AX	1	0	64
+phasenverschiebung	F AA / Z AX N / F ER / SH I / B UH NG	1	0	256
+phonem	F O / N AX M	1	0	2
+phoneme	F O / N E / M AX	2	0	10
+phonetisch	F O / N E / T IH SH	2	0	10
+phrasierung	F RT A / Z I / RT UH NG	2	0	16
+pitch	P IH CH	1	0	0
+plaene	P L EH / N AX	1	0	4
+plan	P L AA N	1	0	4
+planeten	P L A / N E / T AX N	2	0	16
+platz	P L A TS	1	0	0
+ploetzlich	P L ER TS / L IH X	1	64	0
+polizei	P O / L I / TS A IH	3	0	10
+polizist	P O / L I / TS IH S T	3	0	10
+polizisten	P O / L I / TS IH / S T AX N	3	0	10
+position	P O / Z I / TS IH / O N	4	0	74
+praesident	P RT EH / Z I / D EH N T	3	0	20
+preis	P RT A IH S	1	0	0
+prima	P RT I / M AA	1	0	20
+prinz	P RT IH N TS	1	0	0
+prinzessin	P RT IH N / TS EH / S I N	3	0	128
+pro	P RT O	1	0	4
+problem	P RT O / B L E M	2	0	36
+probleme	P RT O / B L E / M AX	2	0	36
+professor	P RT O / F EH / S O RT	2	0	68
+puls	P U L S	1	0	2
+pulsation	P UH L / Z A / TS IH / O N	4	0	128
+pulsieren	P UH L / Z I / RT AX N	2	0	16
+punkt	P UH NG K T	1	0	0
+quantisierung	K V A N / T I / Z I / RT UH NG	3	0	160
+quarten	K V A RT / T AX N	1	0	0
+quasar	K V AA / Z AA RT	1	0	16
+quasare	K V AA / Z AA / RT E	1	0	16
+quatsch	K V A CH	1	0	0
+quinte	K V IH N / T AX	1	0	0
+rache	RT A / X AX	1	0	0
+ran	RT AA N	1	0	2
+rat	RT AA T	1	0	2
+rauf	RT A UH F	1	0	0
+raum	RT A UH M	1	0	0
+raus	RT A UH S	1	0	0
+rausch	RT A UH SH	1	0	0
+rauschen	RT A UH / SH AX N	1	0	0
+rauschsignal	RT A UH SH / Z IH G / N AA L	1	0	256
+recht	RT EH X T	1	4	0
+rechte	RT EH X / T AX	1	4	0
+rechts	RT EH X TS	1	4	0
+red	RT E T	1	0	2
+rede	RT E / D AX	1	0	2
+reden	RT E / D AX N	1	0	2
+redest	RT E / D AX S T	1	0	2
+redet	RT E / D AX T	1	0	2
+regeln	RT E / G AX L N	1	0	2
+regierung	RT E / G I / RT UH NG	2	0	10
+reich	RT A IH X	1	8	0
+reichen	RT A IH / X AX N	1	8	0
+reicht	RT A IH X T	1	8	0
+reihe	RT A IH / AX	1	0	0
+rein	RT A IH N	1	0	0
+reise	RT A IH / Z AX	1	0	0
+reisen	RT A IH / Z AX N	1	0	0
+rennen	RT EH / N AX N	1	0	0
+resonanz	RT E / Z O / N A N TS	1	0	10
+resonanzen	RT E / Z O / N A N / TS AX N	1	0	10
+resonator	RT E / Z O / N AA / T O RT	3	0	138
+resonatoren	RT E / Z O / N A / T O / RT AX N	4	0	138
+respekt	RT EH / S P EH K T	2	0	0
+rest	RT EH S T	1	0	0
+restaurant	RT EH / S T A UH / RT A N T	3	0	0
+retten	RT EH / T AX N	1	0	0
+rhythmik	RT UJ T / M I K	1	0	16
+rhythmisch	RT UJ T / M IH SH	1	0	0
+rhythmus	RT UJ T / M UH S	1	0	0
+rhythmusmaschine	RT UJ T / M UH / S M A / SH IH / N AX	1	0	0
+richter	RT IH X / T ER	1	4	0
+richtig	RT IH X / T IH X	1	36	0
+richtige	RT IH X / T IH / G AX	1	4	0
+richtigen	RT IH X / T IH / G AX N	1	4	0
+richtung	RT IH X / T UH NG	1	4	0
+riecht	RT I X T	1	4	2
+rief	RT I F	1	0	2
+ring	RT IH NG	1	0	0
+risiko	RT I / Z I / K O	1	0	42
+robert	RT O / B ER T	1	0	2
+roehrenverstaerker	RT ER / RT AX N / F ER / SH T EH RT / K ER	1	0	2
+rolle	RT AO / L AX	1	0	0
+rot	RT O T	1	0	2
+rueber	RT UJ / B ER	1	0	2
+ruecken	RT UJ / K AX N	1	0	0
+ruf	RT U F	1	0	2
+rufe	RT U / F AX	1	0	2
+rufen	RT U / F AX N	1	0	2
+ruft	RT UH F T	1	0	0
+ruhe	RT U / AX	1	0	2
+ruhig	RT U / IH X	1	8	2
+rum	RT UH M	1	0	0
+runde	RT UH N / D AX	1	0	0
+runter	RT UH N / T ER	1	0	0
+sache	Z A / X AX	1	0	0
+sachen	Z A / X AX N	1	0	0
+sag	Z AA K	1	0	2
+sage	Z AA / G AX	1	0	2
+sagen	Z AA / G AX N	1	0	2
+sagst	Z AA K S T	1	0	2
+sagt	Z AA K T	1	0	2
+sagte	Z AA G / T AX	1	0	2
+sagten	Z AA G / T AX N	1	0	2
+sagtest	Z AA K / T AX S T	1	0	2
+sah	Z AA	1	0	2
+sahen	Z AA / AX N	1	0	2
+saite	Z A IH / T AX	1	0	0
+saiten	Z A IH / T AX N	1	0	0
+san	Z AA N	1	0	2
+sauber	Z A UH / B ER	1	0	0
+sauer	Z A UH / ER	1	0	0
+schade	SH AA / D AX	1	0	2
+schaden	SH AA / D AX N	1	0	2
+schaetzchen	SH EH TS / X AX N	1	8	0
+schaetze	SH EH / TS AX	1	0	0
+schaetzen	SH EH / TS AX N	1	0	0
+schaffen	SH A / F AX N	1	0	0
+schaffst	SH A F S T	1	0	0
+schafft	SH A F T	1	0	0
+schall	SH A L	1	0	0
+schallwelle	SH A L / V EH / L AX	2	0	0
+schallwellen	SH A L / V EH / L AX N	2	0	0
+schatz	SH A TS	1	0	0
+schau	SH A UH	1	0	0
+schauen	SH A UH / AX N	1	0	0
+schaut	SH A UH T	1	0	0
+scheint	SH A IH N T	1	0	0
+scheiss	SH A IH S	1	0	0
+scheisse	SH A IH / S AX	1	0	0
+scherz	SH EH RT TS	1	0	0
+schicken	SH IH / K AX N	1	0	0
+schicksal	SH IH K / Z AA L	1	0	16
+schickt	SH IH K T	1	0	0
+schiessen	SH I / S AX N	1	0	2
+schiff	SH IH F	1	0	0
+schlaeft	SH L EH F T	1	0	0
+schlaegt	SH L EH K T	1	0	4
+schlaf	SH L AA F	1	0	4
+schlafen	SH L AA / F AX N	1	0	4
+schlag	SH L AA K	1	0	4
+schlagen	SH L AA / G AX N	1	0	4
+schlagzeug	SH L A K / TS AO ER K	1	0	0
+schlagzeuger	SH L A K / TS AO ER / G ER	1	0	0
+schlampe	SH L A M / P AX	1	0	0
+schlecht	SH L EH X T	1	8	0
+schlechte	SH L EH X / T AX	1	8	0
+schlechter	SH L EH X / T ER	1	8	0
+schliessen	SH L I / S AX N	1	0	4
+schliesslich	SH L I / S L IH X	1	64	4
+schlimm	SH L IH M	1	0	0
+schlimmer	SH L IH / M ER	1	0	0
+schloss	SH L AO S	1	0	0
+schluessel	SH L UJ / S AX L	1	0	0
+schluss	SH L UH S	1	0	0
+schmeckt	SH M EH K T	1	0	0
+schmerz	SH M EH RT TS	1	0	0
+schmerzen	SH M EH RT / TS AX N	1	0	0
+schnell	SH N EH L	1	0	0
+schneller	SH N EH / L ER	1	0	0
+schoen	SH ER N	1	0	2
+schoene	SH ER / N AX	1	0	2
+schoenen	SH ER / N AX N	1	0	2
+schoener	SH ER / N ER	1	0	2
+schoenes	SH ER / N AX S	1	0	2
+schon	SH O N	1	0	2
+schrecklich	SH RT EH / K L IH X	1	64	0
+schreiben	SH RT A IH / B AX N	1	0	0
+schreien	SH RT A IH / AX N	1	0	0
+schreit	SH RT A IH T	1	0	0
+schritt	SH RT IH T	1	0	0
+schuetzen	SH UJ / TS AX N	1	0	0
+schuhe	SH U / AX	1	0	2
+schuld	SH UH L T	1	0	0
+schuldig	SH UH L / D IH X	1	32	0
+schule	SH U / L AX	1	0	2
+schuss	SH UH S	1	0	0
+schwanger	SH V A / NG ER	1	0	0
+schwanz	SH V A N TS	1	0	0
+schwarz	SH V A RT TS	1	0	0
+schwarze	SH V A RT / TS AX	1	0	0
+schwarzen	SH V A RT / TS AX N	1	0	0
+schwein	SH V A IH N	1	0	0
+schwer	SH V E RT	1	0	4
+schwert	SH V E RT T	1	0	4
+schwester	SH V EH / S T ER	1	0	0
+schwierig	SH V I / RT IH X	1	32	4
+schwierigkeiten	SH V I / RT IH X / K A IH / T AX N	1	32	4
+schwingung	SH V IH / NG UH NG	1	0	0
+schwingungen	SH V IH / NG UH / NG AX N	1	0	0
+schwoere	SH V ER / RT AX	1	0	4
+see	Z E	1	0	2
+seele	Z E / L AX	1	0	2
+seh	Z E	1	0	2
+sehe	Z E / AX	1	0	2
+sehen	Z E / AX N	1	0	2
+sehr	Z E RT	1	0	2
+seht	Z E T	1	0	2
+sei	Z A IH	1	0	0
+seid	Z A IH T	1	0	0
+seien	Z A IH / AX N	1	0	0
+sein	Z A IH N	1	0	0
+seine	Z A IH / N AX	1	0	0
+seinem	Z A IH / N AX M	1	0	0
+seinen	Z A IH / N AX N	1	0	0
+seiner	Z A IH / N ER	1	0	0
+seines	Z A IH / N AX S	1	0	0
+seit	Z A IH T	1	0	0
+seitdem	Z A IH T / D AX M	1	0	0
+seite	Z A IH / T AX	1	0	0
+sekunde	Z E / K UH N / D AX	1	0	2
+sekunden	Z E / K UH N / D AX N	1	0	2
+selber	Z EH L / B ER	1	0	0
+selbst	Z EH L P S T	1	0	0
+seltsam	Z EH L T / Z AA M	1	0	32
+sequenz	Z E / K V EH N TS	2	0	2
+sequenzen	Z E / K V EH N / TS AX N	2	0	2
+sequenzer	Z E / K V EH N / TS ER	2	0	2
+setz	Z EH TS	1	0	0
+setzen	Z EH / TS AX N	1	0	0
+setzt	Z EH TS T	1	0	0
+seufzt	Z AO ER F TS T	1	0	0
+sich	Z IH X	1	4	0
+sicher	Z IH / X ER	1	4	0
+sicherheit	Z IH / X ER / H A IH T	1	4	0
+sie	Z I	1	0	2
+sieh	Z I	1	0	2
+siehst	Z I S T	1	0	2
+sieht	Z I T	1	0	2
+signal	Z IH G / N AA L	1	0	16
+signale	Z IH G / N AA / L AX	1	0	16
+signalfluss	Z IH G / N A L / F L UH S	1	0	0
+singen	Z IH / NG AX N	1	0	0
+singt	Z IH NG T	1	0	0
+sinn	Z IH N	1	0	0
+sinusschwingung	Z I / N UH S X / V IH / NG UH NG	1	32	2
+sinusschwingungen	Z I / N UH S X / V IH / NG UH / NG AX N	1	32	2
+sinuston	Z I / N UH / S T O N	1	0	66
+sinuswelle	Z I / N UH S / V EH / L AX	3	0	2
+situation	Z I / T U / A / TS IH / O N	5	0	138
+sitzen	Z IH / TS AX N	1	0	0
+sitzt	Z IH TS T	1	0	0
+so	Z O	1	0	2
+sobald	Z O / B A L T	1	0	2
+sofort	Z O / F AO RT T	2	0	2
+sogar	Z O / G AA RT	2	0	10
+sohn	Z O N	1	0	2
+solange	Z O / L A / NG AX	1	0	2
+solche	Z AO L / X AX	1	8	0
+solchen	Z O L / X AX N	1	8	2
+soldat	Z AO L / D AA T	2	0	16
+soldaten	Z AO L / D AA / T AX N	2	0	16
+soll	Z AO L	1	0	0
+sollen	Z AO / L AX N	1	0	0
+sollst	Z AO L S T	1	0	0
+sollte	Z AO L / T AX	1	0	0
+sollten	Z AO L / T AX N	1	0	0
+solltest	Z AO L / T AX S T	1	0	0
+sommer	Z AO / M ER	1	0	0
+sondern	Z AO N / D ER N	1	0	0
+sonne	Z AO / N AX	1	0	0
+sonst	Z AO N S T	1	0	0
+sorge	Z AO RT / G AX	1	0	0
+sorgen	Z AO RT / G AX N	1	0	0
+sowas	Z O / V AA S	1	0	10
+soweit	Z O / V A IH T	2	0	2
+sowieso	Z O / V I / Z O	1	0	42
+spaet	SH P EH T	1	0	4
+spaeter	SH P EH / T ER	1	0	4
+spass	SH P AA S	1	0	4
+speicher	SH P A IH / X ER	1	16	0
+spektral	SH P EH K T / RT AA L	2	0	64
+spektralanalyse	SH P EH K T / RT A / L AA / N A / L UJ / Z AX	1	0	4096
+spektralbereich	SH P EH K T / RT A L / B AX / RT A IH X	1	8192	0
+spektrum	SH P EH K T / RT UH M	1	0	0
+spiel	SH P I L	1	0	4
+spiele	SH P I / L AX	1	0	4
+spielen	SH P I / L AX N	1	0	4
+spielt	SH P I L T	1	0	4
+sprach	SH P RT AA X	1	0	8
+sprache	SH P RT AA / X AX	1	0	8
+sprachen	SH P RT AA / X AX N	1	0	8
+spreche	SH P RT EH / X AX	1	16	0
+sprechen	SH P RT EH / X AX N	1	16	0
+sprecher	SH P RT EH / X ER	1	16	0
+sprechgesang	SH P RT EH X / G E / Z A NG	1	16	64
+sprechstimme	SH P RT EH K / S T IH / M AX	1	0	0
+sprechtempo	SH P RT EH X / T EH M / P O	2	16	512
+sprich	SH P RT IH X	1	16	0
+sprichst	SH P RT IH K S T	1	0	0
+spricht	SH P RT IH X T	1	16	0
+spur	SH P U RT	1	0	4
+stadt	SH T A T	1	0	0
+staendig	SH T EH N / D IH X	1	64	0
+stand	SH T A N T	1	0	0
+starb	SH T A RT P	1	0	0
+stark	SH T A RT K	1	0	0
+statt	SH T A T	1	0	0
+stecken	SH T EH / K AX N	1	0	0
+steckt	SH T EH K T	1	0	0
+steh	SH T E	1	0	4
+stehe	SH T E / AX	1	0	4
+stehen	SH T E / AX N	1	0	4
+stehlen	SH T E / L AX N	1	0	4
+stehst	SH T E S T	1	0	4
+steht	SH T E T	1	0	4
+steig	SH T A IH K	1	0	0
+steigen	SH T A IH / G AX N	1	0	0
+stein	SH T A IH N	1	0	0
+stell	SH T EH L	1	0	0
+stelle	SH T EH / L AX	1	0	0
+stellen	SH T EH / L AX N	1	0	0
+stellt	SH T EH L T	1	0	0
+sterben	SH T EH RT / B AX N	1	0	0
+still	SH T IH L	1	0	0
+stimmbaender	SH T IH M / B EH N / D ER	1	0	0
+stimme	SH T IH / M AX	1	0	0
+stimmen	SH T IH / M AX N	1	0	0
+stimmfuehrung	SH T IH M / F UJ / RT UH NG	1	0	32
+stimmklang	SH T IH M / K L A NG	1	0	0
+stimmt	SH T IH M T	1	0	0
+stirbt	SH T IH RT P T	1	0	0
+stoehnt	SH T ER N T	1	0	4
+stoeren	SH T ER / RT AX N	1	0	4
+stolz	SH T AO L TS	1	0	0
+stopp	SH T AO P	1	0	0
+strand	SH T RT A N T	1	0	0
+strasse	SH T RT AA / S AX	1	0	8
+streit	SH T RT A IH T	1	0	0
+stueck	SH T UJ K	1	0	0
+stunde	SH T UH N / D AX	1	0	0
+stunden	SH T UH N / D AX N	1	0	0
+suche	Z U / X AX	1	0	2
+suchen	Z U / X AX N	1	0	2
+sucht	Z U X T	1	0	2
+suess	Z UJ S	1	0	2
+suesse	Z UJ / S AX	1	0	2
+super	Z U / P ER	1	0	2
+system	Z UJ / S T E M	2	0	16
+tage	T AA / G AX	1	0	2
+tagen	T AA / G AX N	1	0	2
+tages	T AA / G AX S	1	0	2
+tante	T A N / T AX	1	0	0
+tanzen	T A N / TS AX N	1	0	0
+tasche	T A / SH AX	1	0	0
+tat	T AA T	1	0	2
+taten	T AA / T AX N	1	0	2
+tatsaechlich	T A T / Z EH X / L IH X	1	288	0
+taxi	T A K / S I	1	0	16
+team	T E / AA M	1	0	6
+tee	T E	1	0	2
+teil	T A IH L	1	0	0
+teilen	T A IH / L AX N	1	0	0
+telefon	T E / L E / F O N	3	0	42
+termin	T EH RT / M I N	2	0	16
+teufel	T AO ER / F AX L	1	0	0
+thema	T E / M AA	1	0	10
+tief	T I F	1	0	2
+tier	T I RT	1	0	2
+tiere	T I / RT AX	1	0	2
+tisch	T IH SH	1	0	0
+tja	T Y AA	1	0	4
+tochter	T AO X / T ER	1	0	0
+tod	T O T	1	0	2
+toete	T ER / T AX	1	0	2
+toeten	T ER / T AX N	1	0	2
+toetet	T ER / T AX T	1	0	2
+toll	T AO L	1	0	0
+tolle	T AO / L AX	1	0	0
+tor	T O RT	1	0	2
+tot	T O T	1	0	2
+total	T O / T AA L	2	0	10
+tote	T O / T AX	1	0	2
+toten	T O / T AX N	1	0	2
+traegt	T RT EH K T	1	0	4
+traeume	T RT AO ER / M AX	1	0	0
+traf	T RT AA F	1	0	4
+tragen	T RT AA / G AX N	1	0	4
+traum	T RT A UH M	1	0	0
+traurig	T RT A UH / RT IH X	1	64	0
+treffen	T RT EH / F AX N	1	0	0
+treten	T RT E / T AX N	1	0	4
+trifft	T RT IH F T	1	0	0
+trinken	T RT IH NG / K AX N	1	0	0
+trotzdem	T RT AO TS / D AX M	1	0	0
+tschuess	CH UJ S	1	0	0
+tu	T U	1	0	2
+tue	T U / AX	1	0	2
+tuer	T UJ RT	1	0	2
+tun	T U N	1	0	2
+tust	T UH S T	1	0	0
+tut	T U T	1	0	2
+typ	T UJ P	1	0	2
+typen	T UJ / P AX N	1	0	2
+uebel	UJ / B AX L	1	0	1
+ueber	UJ / B ER	1	0	0
+ueberall	UJ / B ER / A L	3	0	1
+ueberhaupt	UJ / B ER / H A UH P T	3	0	1
+ueberleben	UJ / B ER / L E / B AX N	3	0	17
+ueberlegen	UJ / B ER / L E / G AX N	3	0	17
+uebernehmen	UJ / B ER / N E / M AX N	3	0	17
+ueberpruefen	UJ / B ER P / RT UJ / F AX N	3	0	33
+ueberrascht	UJ / B ER / RT A SH T	3	0	1
+ueberraschung	UJ / B ER / RT A / SH UH NG	3	0	1
+ueberzeugt	UJ / B ER / TS AO ER K T	3	0	1
+uebrig	UJ B / RT IH X	1	16	0
+uebrigens	UJ B / RT IH / G AX N S	1	0	0
+uh	U	1	0	1
+uhr	U RT	1	0	1
+um	UH M	1	0	0
+umbringen	UH M B / RT IH / NG AX N	2	0	0
+umgebracht	UH M / G E B / RT A X T	2	0	8
+unbedingt	UH N / B AX / D IH NG T	1	0	0
+und	UH N T	1	0	0
+unfall	UH N / F A L	1	0	0
+ungefaehr	UH N / G AX / F EH RT	1	0	32
+unglaublich	UH N G / L A UH / P L IH X	1	512	0
+unmoeglich	UH N / M ER / K L IH X	1	128	8
+uns	UH N S	1	0	0
+unser	UH N / Z ER	1	0	0
+unsere	UH N Z / RT AX	1	0	0
+unserem	UH N / S AX / RT AX M	1	0	0
+unseren	UH N / Z AX / RT AX N	1	0	0
+unserer	UH N / Z AX / RT ER	1	0	0
+unseres	UH N / Z AX / RT AX S	1	0	0
+unsinn	UH N / Z IH N	1	0	0
+unten	UH N / T AX N	1	0	0
+unter	UH N / T ER	1	0	0
+unterhalten	UH N / T ER / H A L / T AX N	3	0	0
+unternehmen	UH N / T ER / N E / M AX N	3	0	32
+unterschied	UH N / T ER / SH I T	3	0	32
+untertitel	UH N / T ER / T I / T AX L	3	0	32
+unterwegs	UH N / T ER / V E K S	3	0	32
+urlaub	U RT / L A UH P	1	0	1
+van	V AA N	1	0	2
+vater	F AA / T ER	1	0	2
+vaters	F AA / T ER S	1	0	2
+veraendert	F EH / RT EH N / D ER T	2	0	0
+verantwortlich	F EH / RT A N T / V AO RT T / L IH X	2	4096	0
+verantwortung	F EH / RT A N T / V AO RT / T UH NG	2	0	0
+verbindung	F EH RT / B IH N / D UH NG	2	0	0
+verbrechen	F EH RT B / RT EH / X AX N	2	64	0
+verbringen	F EH RT B / RT IH / NG AX N	2	0	0
+verdammt	F EH RT / D A M T	2	0	0
+verdammte	F EH RT / D A M / T AX	2	0	0
+verdammten	F EH RT / D A M / T AX N	2	0	0
+verdammter	F EH RT / D A M / T ER	2	0	0
+verdienen	F EH RT / D I / N AX N	2	0	16
+verdient	F EH RT / D I N T	2	0	16
+verfolgt	F EH RT / F AO L K T	2	0	0
+vergangenheit	F EH RT / G A / NG AX N / H A IH T	2	0	0
+vergessen	F EH RT / G EH / S AX N	2	0	0
+vergiss	F EH RT / G IH S	2	0	0
+vergnuegen	F EH RT / G AX / N UJ / G AX N	3	0	64
+verhaftet	F EH RT / H A F / T AX T	2	0	0
+verhalten	F EH RT / H A L / T AX N	2	0	0
+verheiratet	F EH RT / H A IH / RT AA / T AX T	3	0	128
+verkaufen	F EH RT / K A UH / F AX N	2	0	0
+verkauft	F EH RT / K A UH F T	2	0	0
+verlangt	F EH RT / L A NG T	2	0	0
+verlassen	F EH RT / L A / S AX N	2	0	0
+verletzt	F EH RT / L EH TS T	2	0	0
+verliebt	F EH RT / L I P T	2	0	16
+verlieren	F EH RT / L I / RT AX N	2	0	16
+verloren	F EH RT / L O / RT AX N	2	0	16
+vermisst	F EH RT / M IH S T	2	0	0
+vermutlich	F EH RT / M U T / L IH X	2	256	16
+verpasst	F EH RT / P A S T	2	0	0
+verraten	F EH RT / RT AA / T AX N	2	0	16
+verrueckt	F EH RT / RT UJ K T	2	0	0
+verschwinde	F EH RT / SH V IH N / D AX	2	0	0
+verschwinden	F EH RT / SH V IH N / D AX N	2	0	0
+verschwindet	F EH RT / SH V IH N / D AX T	2	0	0
+verschwunden	F EH RT / SH V UH N / D AX N	2	0	0
+verspreche	F EH RT SH P / RT EH / X AX	2	128	0
+versprechen	F EH RT SH P / RT EH / X AX N	2	128	0
+versprochen	F EH RT SH P / RT AO / X AX N	2	0	0
+verstand	F EH RT / SH T A N T	2	0	0
+verstanden	F EH RT / SH T A N / D AX N	2	0	0
+verstecken	F EH RT / SH T EH / K AX N	2	0	0
+versteckt	F EH RT / SH T EH K T	2	0	0
+versteh	F EH RT / SH T E	2	0	32
+verstehe	F EH RT / SH T E / AX	2	0	32
+verstehen	F EH RT / SH T E / AX N	2	0	32
+verstehst	F EH RT / SH T E S T	2	0	32
+versteht	F EH RT / SH T E T	2	0	32
+versuch	F EH RT / Z U X	2	0	16
+versuche	F EH RT / Z U / X AX	2	0	16
+versuchen	F EH RT / Z U / X AX N	2	0	16
+versucht	F EH RT / Z U X T	2	0	16
+versuchte	F EH RT / Z U X / T AX	2	0	16
+vertrauen	F EH RT T / RT A UH / AX N	2	0	0
+vertraut	F EH RT T / RT A UH T	2	0	0
+verzeihen	F EH RT / TS A IH / AX N	2	0	0
+verzeihung	F EH RT / TS A IH / H UH NG	2	0	0
+viel	F I L	1	0	2
+viele	F I / L AX	1	0	2
+vielen	F I / L AX N	1	0	2
+vielleicht	F I L / L A IH X T	2	64	2
+voellig	F ER / L IH X	1	16	0
+vogel	F O / G AX L	1	0	2
+volk	F AO L K	1	0	0
+voll	F AO L	1	0	0
+voller	F AO / L ER	1	0	0
+vollkommen	F AO L / K AO / M AX N	2	0	0
+vom	F AO M	1	0	0
+von	F AO N	1	0	0
+vor	F AO RT	1	0	0
+vorbei	F O RT / B A IH	2	0	2
+vorbereitet	F O RT / B AX / RT A IH / T AX T	1	0	2
+vorher	F O RT / H E RT	2	0	18
+vorhin	F O RT / H IH N	1	0	2
+vorne	F AO RT / N AX	1	0	0
+vorsicht	F O RT / Z IH X T	1	32	2
+vorsichtig	F O RT / Z IH X / T IH X	1	288	2
+vorstellen	F O RT / SH T EH / L AX N	1	0	2
+vorwaerts	F O RT / V EH RT TS	1	0	2
+wach	V A X	1	0	0
+waehrend	V EH / RT AX N T	1	0	2
+waer	V EH RT	1	0	2
+waere	V EH / RT AX	1	0	2
+waeren	V EH / RT AX N	1	0	2
+waerst	V EH RT S T	1	0	2
+waffe	V A / F AX	1	0	0
+waffen	V A / F AX N	1	0	0
+wagen	V AA / G AX N	1	0	2
+wahl	V AA L	1	0	2
+wahnsinn	V AA N / Z IH N	1	0	2
+wahnsinnig	V AA N / Z IH / N IH X	1	128	2
+wahr	V AA RT	1	0	2
+wahre	V AA / RT AX	1	0	2
+wahrheit	V AA RT / H A IH T	1	0	2
+wahrscheinlich	V AA RT / SH A IH N / L IH X	1	512	2
+wald	V A L T	1	0	0
+wand	V A N T	1	0	0
+wann	V A N	1	0	0
+war	V AA RT	1	0	2
+waren	V AA / RT AX N	1	0	2
+warst	V AA RT S T	1	0	2
+wart	V AA RT T	1	0	2
+warte	V A RT / T AX	1	0	0
+warten	V A RT / T AX N	1	0	0
+wartet	V A RT / T AX T	1	0	0
+warum	V AA / RT UH M	2	0	2
+was	V A S	1	0	0
+wasser	V A / S ER	1	0	0
+weder	V E / D ER	1	0	2
+weg	V E K	1	0	2
+wegen	V E / G AX N	1	0	2
+weh	V E	1	0	2
+weihnachten	V A IH H / N A X / T AX N	1	0	0
+weil	V A IH L	1	0	0
+weile	V A IH / L AX	1	0	0
+wein	V A IH N	1	0	0
+weinen	V A IH / N AX N	1	0	0
+weise	V A IH / Z AX	1	0	0
+weiss	V A IH S	1	0	0
+weisse	V A IH / S AX	1	0	0
+weissen	V A IH / S AX N	1	0	0
+weisst	V A IH S T	1	0	0
+weit	V A IH T	1	0	0
+weiter	V A IH / T ER	1	0	0
+weitere	V A IH / T AX / RT AX	1	0	0
+weiteren	V A IH / T AX / RT AX N	1	0	0
+welche	V EH L / X AX	1	8	0
+welchem	V EH L / X AX M	1	8	0
+welchen	V E L / X AX N	1	8	2
+welcher	V EH L / X ER	1	8	0
+welches	V EH L / X AX S	1	8	0
+welt	V EH L T	1	0	0
+wem	V E M	1	0	2
+wen	V E N	1	0	2
+wenig	V E / N IH X	1	16	2
+weniger	V E / N IH / G ER	1	0	2
+wenigstens	V E / N IH X / S T AX N S	1	16	2
+wenn	V EH N	1	0	0
+wer	V E RT	1	0	2
+werd	V E RT T	1	0	2
+werde	V EH RT / D AX	1	0	0
+werden	V EH RT / D AX N	1	0	0
+werdet	V EH RT / D AX T	1	0	0
+werfen	V EH RT / F AX N	1	0	0
+wert	V EH RT T	1	0	0
+wette	V EH / T AX	1	0	0
+wichtig	V IH X / T IH X	1	36	0
+wie	V I	1	0	2
+wieder	V I / D ER	1	0	2
+wiedersehen	V I / D ER / Z E / AX N	3	0	34
+wieso	V I / Z O	1	0	10
+will	V IH L	1	0	0
+willen	V IH / L AX N	1	0	0
+willkommen	V IH L / K AO / M AX N	1	0	0
+willst	V IH L S T	1	0	0
+wind	V IH N T	1	0	0
+wird	V IH RT T	1	0	0
+wirklich	V IH RT / K L IH X	1	64	0
+wirkt	V IH RT K T	1	0	0
+wirst	V IH RT S T	1	0	0
+wissen	V IH / S AX N	1	0	0
+wisst	V IH S T	1	0	0
+witz	V IH TS	1	0	0
+witze	V IH / TS AX	1	0	0
+witzig	V IH / TS IH X	1	16	0
+wo	V O	1	0	2
+woche	V AO / X AX	1	0	0
+wochen	V AO / X AX N	1	0	0
+wochenende	V AO / X AX / N AX N / D AX	1	0	0
+wofuer	V O / F UJ RT	1	0	10
+woher	V O / H E RT	2	0	10
+wohin	V O / H I N	2	0	10
+wohl	V O L	1	0	2
+wohnen	V O / N AX N	1	0	2
+wohnt	V O N T	1	0	2
+wohnung	V O / N UH NG	1	0	2
+wollen	V AO / L AX N	1	0	0
+wollt	V AO L T	1	0	0
+wollte	V AO L / T AX	1	0	0
+wollten	V AO L / T AX N	1	0	0
+wolltest	V AO L / T AX S T	1	0	0
+womit	V O / M IH T	2	0	2
+worauf	V O / RT A UH F	2	0	2
+worden	V AO RT / D AX N	1	0	0
+wort	V AO RT T	1	0	0
+worte	V AO RT / T AX	1	0	0
+worueber	V O / RT UJ / B ER	1	0	10
+worum	V O / RT UH M	1	0	2
+wovon	V O / V O N	1	0	10
+wozu	V O / TS U	1	0	10
+wuensche	V UJ N / SH AX	1	0	0
+wuenschen	V UJ N / SH AX N	1	0	0
+wuenschte	V UJ N / SH T AX	1	0	0
+wuerde	V UJ RT / D AX	1	0	0
+wuerden	V UJ RT / D AX N	1	0	0
+wuerdest	V UJ RT / D AX S T	1	0	0
+wuesste	V UJ / S T AX	1	0	0
+wuetend	V UJ / T AX N T	1	0	2
+wunder	V UH N / D ER	1	0	0
+wunderbar	V UH N / D ER / B AA RT	1	0	64
+wunderschoen	V UH N / D ER / SH ER N	1	0	64
+wunsch	V UH N SH	1	0	0
+wurde	V UH / AX / D AX	1	0	0
+wurden	V UH / AX / D AX N	1	0	0
+wusste	V UH / S T AX	1	0	0
+wussten	V UH / S T AX N	1	0	0
+wusstest	V UH / S T AX S T	1	0	0
+zahlen	TS AA / L AX N	1	0	2
+zeichen	TS A IH / X AX N	1	8	0
+zeig	TS A IH K	1	0	0
+zeige	TS A IH / G AX	1	0	0
+zeigen	TS A IH / G AX N	1	0	0
+zeigt	TS A IH K T	1	0	0
+zeiten	TS A IH / T AX N	1	0	0
+zeitpunkt	TS A IH T / P UH NG K T	1	0	0
+zeitung	TS A IH / T UH NG	1	0	0
+zerstoeren	TS EH RT / SH T ER / RT AX N	2	0	32
+zerstoert	TS EH RT / SH T ER RT T	2	0	0
+zeug	TS AO ER K	1	0	0
+zeugen	TS AO ER / G AX N	1	0	0
+zieh	TS I	1	0	2
+ziehen	TS I / AX N	1	0	2
+zieht	TS I T	1	0	2
+ziel	TS I L	1	0	2
+ziemlich	TS I M / L IH X	1	32	2
+zimmer	TS IH / M ER	1	0	0
+zu	TS U	1	0	2
+zuerst	TS U / E RT S T	2	0	6
+zufaellig	TS U / F EH / L IH X	2	64	2
+zufall	TS U / F A L	2	0	2
+zufrieden	TS U / F RT I / D AX N	2	0	18
+zug	TS U K	1	0	2
+zuhause	TS U / H A UH / Z AX	2	0	2
+zukunft	TS U / K UH N F T	2	0	2
+zum	TS UH M	1	0	0
+zumindest	TS U / M IH N / D AX S T	2	0	2
+zur	TS U RT	1	0	2
+zurueck	TS U / RT UJ K	2	0	2
+zusammen	TS U / Z A / M AX N	2	0	2
+zustand	TS U / SH T A N T	2	0	2
+zuvor	TS U / F AO RT	2	0	2
+zwar	TS V A RT	1	0	4
+zweite	TS V A IH / T AX	1	0	0
+zweiten	TS V A IH / T AX N	1	0	0
+zwischen	TS V IH / SH AX N	1	0	0
+zwo	TS V O	1	0	4

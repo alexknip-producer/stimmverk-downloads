@@ -1,0 +1,46 @@
+name: STIMMVERK Windows build
+on:
+  push:
+    branches: [build-source]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: windows-build-source
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        id: sdk
+        with:
+          path: ~\stimm-ci-sdk\vst3sdk
+          key: windows-vst3-sdk-3cdf9ca
+      - name: Fetch pinned SDK
+        if: steps.sdk.outputs.cache-hit != 'true'
+        shell: pwsh
+        run: |
+          git clone --recurse-submodules https://github.com/steinbergmedia/vst3sdk.git "$env:USERPROFILE/stimm-ci-sdk/vst3sdk"
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          git -C "$env:USERPROFILE/stimm-ci-sdk/vst3sdk" checkout 3cdf9ca5d1f5b1b21e0a86832aa4abe55607bd96
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          git -C "$env:USERPROFILE/stimm-ci-sdk/vst3sdk" submodule update --init --recursive
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      - name: Build VST3
+        shell: pwsh
+        run: ./vst3/build-windows.ps1 -Sdk "$env:USERPROFILE/stimm-ci-sdk/vst3sdk"
+      - name: Run CTest
+        run: ctest --test-dir vst3/build -C Release --output-on-failure
+      - name: Validate VST3
+        shell: pwsh
+        run: |
+          & vst3/build/bin/Release/validator.exe vst3/build/Stimmverk.vst3
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Stimmverk-Windows-beta
+          path: |
+            vst3/build/Stimmverk.vst3
+            SOURCE-COMMIT

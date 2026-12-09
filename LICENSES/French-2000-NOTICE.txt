@@ -1,0 +1,15 @@
+French base dictionary (dictionaries/french-base.tsv)
+
+The lexicon is distributed in alphabetical order. The 2,000 supplied spellings
+were independently checked against the French 2018 FrequencyWords list
+(Hermit Dave, OpenSubtitles data). 1,987 appear in that list. The remaining
+13 are French music, acoustics, phonetics and general vocabulary. The source
+package's subtitle rankings and frequency counts are not reproduced.
+https://github.com/hermitdave/FrequencyWords/blob/master/content/2018/fr/fr_50k.txt
+The adapted word selection is distributed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Pronunciations come from the supplied Stimmverk FR 2000 package (160 hand
+seeds and 1,840 draft classic eSpeak 1.48.15 readings). The adaptation uses
+Stimmverk phones and syllables and adds compound French cardinals through 100.
+https://espeak.sourceforge.net/
